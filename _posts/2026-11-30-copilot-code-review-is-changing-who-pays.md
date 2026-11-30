@@ -7,7 +7,7 @@ description: "From December 30, Copilot code reviews your org never picked a pay
 author: priya
 image:
   path: /assets/img/posts/copilot-code-review-lead.svg
-  alt: "Two developers talking through code on their laptops at a code review session (Photo: Matthew (WMF), CC BY-SA 3.0, via Wikimedia Commons)"
+  alt: "A Copilot code review comment on a pull request, flagging a typo with a High severity label and a suggested fix (Screenshot: GitHub Docs)"
 og_image: /assets/og/copilot-code-review-is-changing-who-pays.png
 faq:
   - q: "Who pays for Copilot code review after December 30, 2026?"
@@ -46,8 +46,8 @@ GitHub publishes estimates for the AI credits part of a single review, and the s
 
 One AI credit is $0.01, so a Balanced review runs about 150 credits and a Max review about 1,000. Balanced is the default, which sounds safe until you do the seat math. A Copilot Business seat adds 1,900 credits a month to the org's shared pool, worth $19. At GitHub's average, that covers roughly 12 Balanced reviews, or not quite two Max reviews. An Enterprise seat adds 3,900 credits, worth $39. A developer on Copilot Pro gets 1,500 credits a month, so ten Balanced reviews at the average price would eat their whole $15 allowance.
 
-![A developer reading code on a laptop during a code review session](/assets/img/posts/copilot-code-review-thinking.svg){: width="350" }
-*Developers reviewing code together (Photo: Matthew (WMF), CC BY-SA 3.0, via Wikimedia Commons)*
+![The review effort menu on a pull request, with Adaptive, Lite, Balanced, and Max](/assets/img/posts/copilot-code-review-thinking.svg){: width="350" }
+*The effort menu on a pull request: Lite, Balanced, and Max are the whole cost story (Screenshot: GitHub Changelog)*
 
 The estimates exclude Actions minutes, and the real cost rises with pull request size and custom instructions. A big pull request with long repo instructions costs more than a typo fix, and reviewing every push on a busy pull request multiplies the bill. There is also an Adaptive option in public preview that picks the effort level per pull request, sending small changes to Lite and the risky ones to Max. It is the sensible default for teams that do not want to think about this per pull request, but it does not cap anything by itself.
 
@@ -65,8 +65,8 @@ Pick Member if you want reviews to keep drawing on each developer's own allowanc
 
 Then set the guardrails, because the billing choice alone does not cap spend. Set a budget for AI Credits paid usage, which is the only hard stop, and set a Maximum review effort ceiling. The ceiling matters more than the default: lowering the default effort level to Lite will not stop a developer from picking Max manually on a pull request, and one Max review costs roughly forty Lite reviews. The ceiling is what makes the budget real.
 
-![Developers working on laptops at a code review session](/assets/img/posts/copilot-code-review-team.svg){: width="350" }
-*The whole team shares the bill now, one way or another (Photo: Matthew (WMF), CC BY-SA 3.0, via Wikimedia Commons)*
+![The Copilot code review settings page with default and maximum review effort levels](/assets/img/posts/copilot-code-review-team.svg){: width="350" }
+*The Copilot code review settings, where the default and maximum effort levels live (Screenshot: GitHub Changelog)*
 
 If you run a small org, do the seat math first. Ten developers on Business is 19,000 pooled credits a month, which sounds generous until automatic review on every push starts burning 150 credits a review across a busy repo. That is still cheap compared to a human reviewer's hour, and I would not turn the feature off over it. But cheap and unbudgeted are different things, and December 30 is the day the difference starts showing up on your bill.
 
