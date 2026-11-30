@@ -6,7 +6,7 @@ tags: [github, github-copilot, copilot, code-review, ai-credits, billing]
 description: "From December 30, Copilot code reviews your org never picked a payer for will bill to the organization instead of the developer. Here is what one review costs and the two-minute fix."
 author: priya
 image:
-  path: /assets/img/posts/copilot-code-review-lead.svg
+  path: /assets/img/posts/copilot-code-review-pr-comment.svg
   alt: "A Copilot code review comment on a pull request, flagging a typo with a High severity label and a suggested fix (Screenshot: GitHub Docs)"
 og_image: /assets/og/copilot-code-review-is-changing-who-pays.png
 faq:
