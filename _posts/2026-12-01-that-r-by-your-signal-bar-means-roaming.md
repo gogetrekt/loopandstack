@@ -6,8 +6,8 @@ tags: [roaming, android, signal, travel, data-roaming, mobile-data]
 description: "That little R next to your signal bars means your phone is roaming on another carrier's network. Sometimes it is free, sometimes it is $12 a day. Here is how to tell which one you are in."
 author: marcus
 image:
-  path: /assets/img/posts/roaming-r-lead.svg
-  alt: "A traveler checking his phone in an airport terminal (Photo: CestLaGrève)"
+  path: /assets/img/posts/roaming-r-phone.svg
+  alt: "A phone showing the roaming setting, with a small R next to the signal bars in the status bar (Photo: How-To Geek)"
 og_image: /assets/og/that-r-by-your-signal-bar-means-roaming.png
 faq:
   - q: "What does the R next to my signal bars mean?"
@@ -32,9 +32,9 @@ Two kinds of roaming trigger it. Domestic roaming is your phone borrowing anothe
 
 It also works the other way. No R does not always mean no roaming. Your carrier decides what counts as roaming on its side, and some partner networks never trigger the icon at all. The letter is a hint, not a contract.
 
-![A phone showing signal strength bars](/assets/img/posts/roaming-r-signal.svg){: width="350" }
+![Close-up of the status bar showing the R next to the signal bars](/assets/img/posts/roaming-r-icon-closeup.svg){: width="350" }
 
-*Full bars do not mean full speed, and they say nothing about whose network you are on. (Photo: Leak.pt)*
+*That little R next to the bars is the whole story. (Photo: How-To Geek)*
 
 ## When it costs you money
 
