@@ -54,7 +54,7 @@
 
   {% if page.og_image and page.image.path %}
     {%- capture og_old_url -%}{{ page.image.path | absolute_url }}{%- endcapture -%}
-    {%- capture og_new_url -%}{{ page.og_image | absolute_url }}{%- endcapture -%}
+    {%- capture og_new_url -%}{{ page.og_image | append: '?v=2' | absolute_url }}{%- endcapture -%}
     {% assign seo_tags = seo_tags | replace: og_old_url, og_new_url %}
     {% assign seo_tags = seo_tags | replace: page.image.path, og_new_url %}
   {% endif %}
