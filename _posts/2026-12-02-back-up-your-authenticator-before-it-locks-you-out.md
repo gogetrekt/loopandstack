@@ -31,14 +31,14 @@ The job is three small habits: turn on your app's backup, save your recovery cod
 
 ```mermaid
 flowchart TD
-    A[Which authenticator do you use?] --> B[Google Authenticator]
-    A --> C[Microsoft Authenticator]
-    A --> D[Aegis or 2FAS]
+    A[Which authenticator<br/>do you use?] --> B[Google<br/>Authenticator]
+    A --> C[Microsoft<br/>Authenticator]
+    A --> D[Aegis<br/>or 2FAS]
     A --> E[Authy]
-    B --> F[Sign in to a Google Account in the app. Codes sync automatically.]
-    C --> G[Turn on cloud backup in Settings. Restore only works on the same platform.]
-    D --> H[Export an encrypted file with a password. Store it off the phone.]
-    E --> I[No export exists. Re-add each account in a new app, then leave Authy.]
+    B --> F[Sign in to a Google<br/>Account. Codes sync.]
+    C --> G[Turn on cloud backup<br/>in Settings. Same<br/>platform only.]
+    D --> H[Export an encrypted<br/>file. Store it<br/>off the phone.]
+    E --> I[No export. Re-add each<br/>account, then<br/>leave Authy.]
 ```
 
 ## Google Authenticator: sign in and you are mostly done
