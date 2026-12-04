@@ -57,6 +57,12 @@
     {%- capture og_new_url -%}{{ page.og_image | append: '?v=3' | absolute_url }}{%- endcapture -%}
     {% assign seo_tags = seo_tags | replace: og_old_url, og_new_url %}
     {% assign seo_tags = seo_tags | replace: page.image.path, og_new_url %}
+    {%- comment -%} jekyll-seo-tag HTML-escapes & as &amp; in URLs, so a lead
+      image URL with a query string never matches the raw form above. {%- endcomment -%}
+    {%- capture og_old_url_esc -%}{{ og_old_url | replace: '&', '&amp;' }}{%- endcapture -%}
+    {% assign seo_tags = seo_tags | replace: og_old_url_esc, og_new_url %}
+    {%- capture og_path_esc -%}{{ page.image.path | replace: '&', '&amp;' }}{%- endcapture -%}
+    {% assign seo_tags = seo_tags | replace: og_path_esc, og_new_url %}
   {% endif %}
 
   {{ seo_tags }}
