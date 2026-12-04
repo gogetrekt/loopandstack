@@ -95,7 +95,7 @@ module LasOg
     draw_text(img, 354, 178, "loop and stack", 3, WHITE)
     draw_text(img, 358, 330, "all about the tools", 2, MUTED)
     draw_text(img, 358, 410, "that power modern tech", 2, MUTED)
-    img.save(path)
+    img.save(path, :color_mode => ChunkyPNG::COLOR_TRUECOLOR)
   end
 
   # WhatsApp center-crops the 1200x630 card to about 3.3:1 in link
@@ -137,7 +137,7 @@ module LasOg
         draw_text(img, 90, start_y + i * step, ln, 2, WHITE)
       end
     end
-    img.save(path)
+    img.save(path, :color_mode => ChunkyPNG::COLOR_TRUECOLOR)
   end
   def inside_rounded?(x, y, size, r)
     return true if (x >= r && x < size - r) || (y >= r && y < size - r)
