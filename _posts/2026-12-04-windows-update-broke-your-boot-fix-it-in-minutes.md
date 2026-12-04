@@ -6,7 +6,7 @@ tags: [windows-11, windows-update, boot-loop, pxhlpa64, winre, troubleshooting]
 description: "Microsoft confirmed that an old disc-burning driver stops some Windows 11 PCs from booting after recent updates. The fix is renaming one file in the recovery environment, and it takes about five minutes."
 author: daniel
 image:
-  path: https://www.cio.com/wp-content/uploads/2025/06/4013766-0-09145700-1751018803-shutterstock_2492665631.jpg?quality=50&strip=all&w=1046
+  path: /assets/img/posts/windows-boot-bsod-lead.svg
   alt: "A laptop showing the Windows blue screen of death (Photo: Shutterstock)"
 og_image: /assets/og/windows-update-broke-your-boot-fix-it-in-minutes.png
 faq:
@@ -32,7 +32,7 @@ So why does it break now? The trigger is virtualization-based security, the Wind
 
 The failure started with KB5127936, the October 28 preview update, and it carries into every update since, including the November 10 Patch Tuesday release KB5132061. Microsoft lists Windows 11 versions 24H2, 25H2, 26H1, and 26H2 as affected. Windows Server is not. Microsoft says a permanent resolution is planned for the coming days, but you do not need to wait for it.
 
-![An open DVD drive tray with a disc above it](https://img.myloview.se/vaggdekor/dvd-brannare-isolerat-700-25382260.jpg){: width="350" }
+![An open DVD drive tray with a disc above it](/assets/img/posts/windows-boot-dvd-drive.svg){: width="350" }
 *The culprit is a driver from the disc-burning era. It can linger on your PC for years after the software that installed it is gone. (Photo: Myloview)*
 
 ## The fix: rename one file from the recovery environment
@@ -50,7 +50,7 @@ If your PC still boots, skip ahead to the version check below. If it does not, h
 4. **Run the rename command it prints.** It looks like `ren D:\Windows\System32\drivers\PxHlpa64.sys PxHlpa64.sys.old`, with whatever letter it found in place of D:. Renaming instead of deleting is deliberate. Windows simply skips a driver it cannot find, and you keep the original file around in case you ever need it back.
 5. **Type `exit`, pick Continue, and let the PC restart.** It should boot straight to your desktop.
 
-![A laptop showing the Windows Automatic Repair screen (Photo: Marple Tech)](https://www.marpletech.co.uk/images/failedrepair_help_hub.webp){: width="350" }
+![A laptop showing the Windows Automatic Repair screen (Photo: Marple Tech)](/assets/img/posts/windows-boot-repair-screen.svg){: width="350" }
 *This is the screen that starts the repair. Pick Advanced options, not Shut down.*
 
 That is the entire fix, and it is Microsoft's own workaround, not a forum hack. The driver is the only thing being removed from the boot path. Your files, apps, and settings are untouched.
