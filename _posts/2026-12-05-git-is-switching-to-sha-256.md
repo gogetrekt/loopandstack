@@ -6,7 +6,7 @@ tags: [git, github, sha-256, sha-1, git-3.0]
 description: "GitHub now lets new repositories use SHA-256 instead of SHA-1. The choice is permanent, Git 3.0 makes it the default, and your tooling needs a check first."
 author: priya
 image:
-  path: https://res.cloudinary.com/highereducation/images/f_auto%2Cq_auto/v1664382119/ComputerScience.org/Person-coding-laptop-computer-desktop-desk-office/Person-coding-laptop-computer-desktop-desk-office.jpg?_i=AA
+  path: https://res.cloudinary.com/highereducation/images/f_auto,q_auto/v1664382119/ComputerScience.org/Person-coding-laptop-computer-desktop-desk-office/Person-coding-laptop-computer-desktop-desk-office.jpg?_i=AA
   alt: "Two developers working at desks with code on their monitors (Photo: ComputerScience.org)"
 og_image: /assets/og/git-is-switching-to-sha-256.png
 faq:
