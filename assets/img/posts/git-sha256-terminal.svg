@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="252" viewBox="0 0 800 252" role="img" aria-label="Terminal output showing a SHA-256 Git repository being created">
+  <rect x="0" y="0" width="800" height="252" rx="12" fill="#0d1117"/>
+  <circle cx="28" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="50" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="72" cy="24" r="6" fill="#27c93f"/>
+  <text x="28" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#7ee787">$</tspan> git init -b main --object-format=sha256 demo</text>
+  <text x="28" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">Initialized empty Git repository in /tmp/sha256-demo/demo/.git/</text>
+  <text x="28" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#7ee787">$</tspan> git rev-parse --show-object-format</text>
+  <text x="28" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">sha256</text>
+  <text x="28" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#7ee787">$</tspan> git rev-parse HEAD</text>
+  <text x="28" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#7ee787">6e2a77b8698b0070bc6ee7de292746b40ba3085600ecb7fa3742ce7cfb7af7e6</text>
+</svg>

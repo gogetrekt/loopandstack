@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="A SHA-1 commit hash with 40 characters next to a SHA-256 commit hash with 64 characters">
+  <rect x="0" y="0" width="800" height="300" rx="12" fill="#0d1117"/>
+  <text x="36" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">SHA-1</text>
+  <text x="110" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" font-weight="bold">40 characters</text>
+  <rect x="36" y="66" width="640" height="14" rx="7" fill="#30363d"/>
+  <rect x="36" y="66" width="400" height="14" rx="7" fill="#f0883e"/>
+  <text x="36" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#7ee787">feb53f298ef8965ad059f742bc5a57f541c65ff4</text>
+  <text x="36" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8b949e">SHA-256</text>
+  <text x="110" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#e6edf3" font-weight="bold">64 characters</text>
+  <rect x="36" y="186" width="640" height="14" rx="7" fill="#30363d"/>
+  <rect x="36" y="186" width="640" height="14" rx="7" fill="#79c0ff"/>
+  <text x="36" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#7ee787">6e2a77b8698b0070bc6ee7de292746b40ba3085600ecb7fa3742ce7cfb7af7e6</text>
+  <text x="36" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">Real commit IDs: SHA-1 from a local repository, SHA-256 from a test repository created for this article.</text>
+</svg>
