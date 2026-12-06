@@ -35,9 +35,9 @@ When Chrome loads your site over HTTPS, it follows signatures from your certific
 
 ```mermaid
 flowchart TD
-    A["Root CA key: ECDSA P-256"] --> B["Intermediate CA key: ECDSA P-256"]
-    B --> C["Your site certificate: RSA key, valid until 2028"]
-    C --> D["Chrome 164 shows a full-page warning"]
+    A["Root CA key<br/>ECDSA P-256"] --> B["Intermediate CA key<br/>ECDSA P-256"]
+    B --> C["Your site certificate<br/>RSA key, valid until 2028"]
+    C --> D["Chrome 164<br/>full-page warning"]
 ```
 
 The fix is equally specific. A replacement certificate must come from a CA whose chain contains no P-256 CA key, ideally one that follows the NSA's CNSA 1.0 algorithm suite. Chrome recommends P-384 or RSA with at least 3,072-bit keys. Your own P-256 leaf key is outside the rule for now: it keeps working as long as the authorities above it are clean, though Google strongly encourages moving your own server keys off P-256 too, and enabling hybrid X25519MLKEM768 key agreement so traffic stays safe from harvest-now-decrypt-later attacks.
