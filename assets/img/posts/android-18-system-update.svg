@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" role="img" aria-label="A Pixel phone in Settings showing the Android 18 Beta 1 system update">
+  <rect x="200" y="8" width="300" height="504" rx="36" fill="#1f1f1f"/>
+  <rect x="212" y="20" width="276" height="480" rx="26" fill="#f8f9fa"/>
+  <rect x="312" y="30" width="76" height="16" rx="8" fill="#1f1f1f"/>
+  <text x="228" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#202124">&#8249;</text>
+  <text x="252" y="76" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#202124">System update</text>
+  <rect x="228" y="100" width="244" height="190" rx="16" fill="#ffffff" stroke="#dadce0" stroke-width="1.5"/>
+  <circle cx="350" cy="140" r="26" fill="#e8f0fe"/>
+  <text x="350" y="149" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1a73e8" text-anchor="middle">18</text>
+  <text x="350" y="196" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#202124" text-anchor="middle">Android 18 Beta 1</text>
+  <text x="350" y="220" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5f6368" text-anchor="middle">Beta  December 2026</text>
+  <rect x="262" y="238" width="176" height="36" rx="18" fill="#1a73e8"/>
+  <text x="350" y="261" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">Download and install</text>
+  <text x="228" y="322" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5f6368">Current version</text>
+  <text x="472" y="322" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#202124" text-anchor="end">Android 17</text>
+  <rect x="228" y="336" width="244" height="1.5" fill="#dadce0"/>
+  <text x="228" y="366" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5f6368">Security update</text>
+  <text x="472" y="366" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#202124" text-anchor="end">Nov 5, 2026</text>
+  <rect x="228" y="380" width="244" height="1.5" fill="#dadce0"/>
+  <text x="228" y="410" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5f6368">Last checked</text>
+  <text x="472" y="410" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#202124" text-anchor="end">Just now</text>
+  <text x="228" y="452" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5f6368">Keep the phone charged and on Wi-Fi</text>
+  <text x="228" y="474" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5f6368">while the update installs.</text>
+</svg>

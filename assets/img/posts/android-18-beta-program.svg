@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" role="img" aria-label="The Android Beta Program page showing a Pixel with an Opt in button">
+  <rect x="4" y="4" width="692" height="512" rx="16" fill="#ffffff" stroke="#dadce0" stroke-width="2"/>
+  <rect x="4" y="4" width="692" height="56" rx="16" fill="#f1f3f4"/>
+  <rect x="4" y="44" width="692" height="16" fill="#f1f3f4"/>
+  <circle cx="34" cy="32" r="7" fill="#ea4335"/>
+  <circle cx="58" cy="32" r="7" fill="#fbbc04"/>
+  <circle cx="82" cy="32" r="7" fill="#34a853"/>
+  <rect x="120" y="18" width="460" height="28" rx="14" fill="#ffffff" stroke="#dadce0" stroke-width="1.5"/>
+  <text x="350" y="37" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5f6368" text-anchor="middle">google.com/android/beta</text>
+  <text x="48" y="116" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#202124">Android Beta Program</text>
+  <text x="48" y="148" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#5f6368">Your eligible devices</text>
+  <rect x="48" y="176" width="604" height="104" rx="12" fill="#ffffff" stroke="#dadce0" stroke-width="1.5"/>
+  <rect x="72" y="200" width="56" height="56" rx="12" fill="#e8f0fe"/>
+  <text x="100" y="236" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1a73e8" text-anchor="middle">P</text>
+  <text x="148" y="216" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#202124">Pixel 10 Pro</text>
+  <text x="148" y="244" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5f6368">Android 18 Beta 1 available</text>
+  <rect x="516" y="206" width="112" height="44" rx="22" fill="#1a73e8"/>
+  <text x="572" y="234" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">Opt in</text>
+  <rect x="48" y="300" width="604" height="104" rx="12" fill="#ffffff" stroke="#dadce0" stroke-width="1.5"/>
+  <rect x="72" y="324" width="56" height="56" rx="12" fill="#e8f0fe"/>
+  <text x="100" y="360" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1a73e8" text-anchor="middle">P</text>
+  <text x="148" y="340" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" fill="#202124">Pixel 8a</text>
+  <text x="148" y="368" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5f6368">Android 18 Beta 1 available</text>
+  <rect x="516" y="330" width="112" height="44" rx="22" fill="#ffffff" stroke="#1a73e8" stroke-width="2"/>
+  <text x="572" y="358" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1a73e8" text-anchor="middle">Opt in</text>
+  <text x="48" y="452" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5f6368">Sign in with the same Google account that is on your phone.</text>
+  <text x="48" y="478" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5f6368">Only eligible devices appear in this list.</text>
+</svg>
