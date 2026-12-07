@@ -7,7 +7,7 @@ description: "MoodyRoutine brings Samsung-style Modes and Routines to Pixel phon
 author: marcus
 image:
   path: /assets/img/posts/pixel-moodyroutine-lead.svg
-  alt: "A Google Pixel 8 held in a hand, showing the camera bar and G logo (Photo: b2c-contenthub)"
+  alt: "A Google Pixel 8 held in a hand, showing the home screen (Photo: PhoneArena)"
 og_image: /assets/og/give-your-pixel-samsung-style-automations.png
 faq:
   - q: "Is MoodyRoutine on the Google Play Store?"
