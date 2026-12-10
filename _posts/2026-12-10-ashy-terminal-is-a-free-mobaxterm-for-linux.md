@@ -1,6 +1,6 @@
 ---
 title: "Ashy Terminal Is a Free MobaXterm for Linux"
-date: 2026-12-10 07:45:00 +0700
+date: 2026-12-10 08:00:00 +0700
 categories: [Linux]
 tags: [ashy-terminal, mobaxterm, ssh, sftp, terminal, linux, flathub]
 description: "Ashy Terminal packs SSH sessions, SFTP, and split panes into one free Linux terminal. It is the closest thing to MobaXterm on Linux, and it comes with real trade-offs."
