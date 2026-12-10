@@ -6,7 +6,7 @@ tags: [sqlite, sqlite-3-55, ai-assisted-development, databases, richard-hipp]
 description: "SQLite 3.55.0 is the first release shaped by AI coding agents, after a flood of machine-written bug reports forced the world's most-used database to change how it works."
 author: priya
 image:
-  path: /assets/img/posts/sqlite-355-logo-lead.svg
+  path: /assets/img/posts/sqlite-355-logo-lead-v2.svg
   alt: "The SQLite logo (Image: SQLite project)"
 og_image: /assets/og/sqlite-3-55-was-partly-written-by-ai.png
 faq:
