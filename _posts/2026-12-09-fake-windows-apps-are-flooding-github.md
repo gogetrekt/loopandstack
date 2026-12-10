@@ -6,8 +6,8 @@ tags: [github, clickfix, infostealer, malware, windows, powershell, fake-reposit
 description: "Attackers created 214 GitHub accounts in 39 minutes and filled them with fake repos for ChatGPT, Zoom, and Docker. The trap is a command the page asks you to paste."
 author: tomas
 image:
-  path: /assets/img/posts/fake-windows-apps-lead.svg
-  alt: "A laptop displaying lines of code on a desk in a modern office (Photo: The Virtual IT Professional)"
+  path: /assets/img/posts/fake-windows-apps-terminal.svg
+  alt: "A Windows Terminal window showing a PowerShell prompt (Photo: BetaNews)"
 og_image: /assets/og/fake-windows-apps-are-flooding-github.png
 faq:
   - q: "I pasted a command from a GitHub Pages download site. What do I do now?"
@@ -48,9 +48,6 @@ That is the whole trick. Your browser never downloads a file, so there is no dow
 The campaign even hides from researchers. BleepingComputer found the server checks the HTTP user agent: visit with a Chrome user agent and you get a harmless script pretending to be a "Windows component check" that reports no issues found. Request the same URL with a Windows PowerShell user agent and you get the real script. Anyone who tried to verify the page in a browser saw nothing wrong, which is presumably the point.
 
 The real script downloads a Base64-encoded executable, decodes it, saves it as `cmmd.exe`, and launches it. If it runs with administrator rights, it tries to turn off SmartScreen and adds a Microsoft Defender exclusion for the entire C: drive. It screenshots the desktop and uploads it to the attacker's server, shows a fake diagnostic scan to keep you watching something reassuring, then clears the clipboard and the PowerShell command history. The executable's file properties name it "Nexxus System Utilities", and VirusTotal flags it as an infostealer. BleepingComputer found it talks to a command-and-control server with a Russian-language panel called "Nox". VirusTotal researchers reported an infostealer called NOX Stealer in October, later rebranded as BOMBAY Stealer, but BleepingComputer says it could not confirm whether this campaign's malware is related.
-
-![A Windows Terminal window showing a PowerShell prompt](/assets/img/posts/fake-windows-apps-terminal.svg){: width="350" }
-*The paste step is the whole attack. No legitimate installer has ever needed you to do this. (Photo: BetaNews)*
 
 ## Spot it in 30 seconds
 

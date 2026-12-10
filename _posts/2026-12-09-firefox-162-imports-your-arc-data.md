@@ -6,8 +6,8 @@ tags: [firefox-162, firefox, arc-browser, browser-migration, mozilla]
 description: "Firefox 162 can finally import your Arc spaces and favorites as bookmarks, and it lands two weeks before Arc stops working for good on December 22."
 author: daniel
 image:
-  path: /assets/img/posts/firefox-162-arc-import-lead.svg
-  alt: "A hand dragging browser tabs across a laptop screen (Photo: Lifehacks24)"
+  path: /assets/img/posts/firefox-162-about-lead.svg
+  alt: "Firefox 162's About dialog showing version 162.0 (Screenshot: Linuxiac)"
 og_image: /assets/og/firefox-162-imports-your-arc-data.png
 faq:
   - q: "When does Arc stop working?"

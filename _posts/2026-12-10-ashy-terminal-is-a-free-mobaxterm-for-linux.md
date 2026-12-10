@@ -6,8 +6,8 @@ tags: [ashy-terminal, mobaxterm, ssh, sftp, terminal, linux, flathub]
 description: "Ashy Terminal packs SSH sessions, SFTP, and split panes into one free Linux terminal. It is the closest thing to MobaXterm on Linux, and it comes with real trade-offs."
 author: jonas
 image:
-  path: /assets/img/posts/ashy-terminal-datacenter-lead.svg
-  alt: "Rows of server racks in a dark data center aisle (Photo: Kala Genset)"
+  path: /assets/img/posts/ashy-terminal-hero-lead.svg
+  alt: "Ashy Terminal with the sessions sidebar and fastfetch output (Screenshot: Ashy Terminal project)"
 og_image: /assets/og/ashy-terminal-is-a-free-mobaxterm-for-linux.png
 faq:
   - q: "Is Ashy Terminal really free?"
