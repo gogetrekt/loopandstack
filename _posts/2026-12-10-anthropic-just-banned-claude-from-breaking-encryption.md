@@ -6,7 +6,7 @@ tags: [anthropic, claude, encryption, cryptography, ecc, post-quantum, ai-safety
 description: "Anthropic now blocks Claude from research that could break widely used encryption. The ban is narrow, but cryptographers say it locks out the wrong people."
 author: daniel
 image:
-  path: /assets/img/posts/anthropic-claude-logo-lead.svg
+  path: /assets/img/posts/anthropic-claude-logo-lead-v2.svg
   alt: "The Claude logo (Image: Anthropic)"
 og_image: /assets/og/anthropic-just-banned-claude-from-breaking-encryption.png
 faq:
