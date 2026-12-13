@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="How video_read works: the model scans an hour-long video, then reads a short segment at two frames per second">
+<rect width="1000" height="470" fill="#101418"/>
+<text x="48" y="56" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#f2f5f7">How video_read spends its attention</text>
+<text x="48" y="86" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9fb0bc">Example from OpenAI's video guide: find the moment, then look closer.</text>
+<rect x="48" y="140" width="904" height="46" rx="8" fill="#26313a"/>
+<rect x="48" y="140" width="904" height="46" rx="8" fill="none" stroke="#3d4a55"/>
+<rect x="408" y="140" width="30" height="46" fill="#2fbf71"/>
+<text x="48" y="128" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#f2f5f7">60-minute recording</text>
+<text x="918" y="128" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9fb0bc">60:00</text>
+<text x="400" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2fbf71">12:29 to 12:31</text>
+<text x="48" y="258" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f2f5f7">1. Listen first. Narration or a sound cue narrows the search.</text>
+<text x="48" y="292" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f2f5f7">2. Read the segment: 2 frames per second for 2 seconds = 4 frames at 768x432.</text>
+<text x="48" y="326" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f2f5f7">3. Pay only for what was read: about 1,616 image tokens + 40 audio tokens.</text>
+<text x="48" y="360" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f2f5f7">4. Check the receipts: every video_read_call lists its seconds, frame rate, and size.</text>
+<text x="48" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#71828f">Diagram: loop and stack, numbers from OpenAI's video understanding guide.</text>
+</svg>
