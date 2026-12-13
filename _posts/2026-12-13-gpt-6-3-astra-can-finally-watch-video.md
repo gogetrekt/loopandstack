@@ -6,7 +6,7 @@ tags: [openai, gpt-6-3-astra, chatgpt, video-understanding, codex, github-copilo
 description: "GPT-6.3 Astra hears sound and watches motion directly, and answers questions about hour-long video for about 20x less. Here is where it works, and where it does not."
 author: daniel
 image:
-  path: /assets/img/posts/gpt-6-3-astra-video-lead.svg
+  path: /assets/img/posts/gpt-6-3-astra-video-lead-v2.svg
   alt: "A tennis rally on Wimbledon's Centre Court seen from high behind the baseline, the kind of single-camera footage GPT-6.3 Astra analyzed in OpenAI's demo (Photo: Wikimedia Commons)"
 og_image: /assets/og/gpt-6-3-astra-can-finally-watch-video.png
 faq:
