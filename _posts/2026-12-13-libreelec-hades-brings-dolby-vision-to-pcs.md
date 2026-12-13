@@ -36,12 +36,12 @@ Profile 7 video has two layers: a base layer that any HDR10 player can show, and
 
 Hades uses the PC's GPU to decode both layers in hardware, rebuilds the picture as the Dolby Vision specification defines it, and sends it to the TV with its per-frame metadata in TV-led mode. TV-led matters: the TV does its own Dolby Vision processing with its own panel knowledge, the same way it does for a certified player. Hades supports profiles 5, 7 FEL, 7 MEL, and 8.1.
 
-![Diagram of the Hades Dolby Vision signal path from film file through GPU decoding and picture rebuilding to the TV over HDMI](/assets/img/posts/libreelec-hades-signal-path.svg){: width="350" }
+![Diagram of the Hades Dolby Vision signal path from film file through GPU decoding and picture rebuilding to the TV over HDMI](/assets/img/posts/libreelec-hades-signal-path.svg)
 *The whole trick in four steps. The PC does the rebuilding, the TV does the mapping. (Diagram: loop and stack)*
 
 What sold me on taking this seriously is the player information page. Press O during playback and Hades tells you, in one sentence, whether the video is playing as intended, and if not, what is wrong and what to do about it. Underneath sits the full signal path: what the file carries, which layers were decoded, which metadata levels reached the TV, GPU time per frame, dropped frames. Look at the lead screenshot again. That is a Profile 7 FEL film at 3840x2160 and 23.976 fps, sent native TV-led to an LG C5, with TrueHD Atmos passed through and zero failed frames in ten seconds. Home theater software almost never explains itself this well.
 
-![LibreELEC Hades Dolby Vision page showing metadata levels in the file, used by Hades, and sent to the TV](/assets/img/posts/libreelec-hades-dolby-vision-page.svg){: width="350" }
+![LibreELEC Hades Dolby Vision page showing metadata levels in the file, used by Hades, and sent to the TV](/assets/img/posts/libreelec-hades-dolby-vision-page.svg)
 *The Dolby Vision page breaks down every metadata level. Obsessive, in a good way. (Screenshot: LibreELEC Hades project)*
 
 ## The hardware chain has to cooperate
@@ -70,7 +70,7 @@ The safe way in takes a few minutes and touches nothing on your Windows install:
 4. Choose Run. The first start prepares storage and restarts once, then a short wizard asks about your display and network.
 5. Run Settings, LibreELEC, System, Check this setup. It plays test pictures in SDR, HDR10, HLG, and Dolby Vision, plays a chime in each audio format, and reports what actually reached your TV.
 
-![LibreELEC Hades boot menu showing Run, Run with internal disks read-only, Live, and Installer options](/assets/img/posts/libreelec-hades-boot-menu.svg){: width="350" }
+![LibreELEC Hades boot menu showing Run, Run with internal disks read-only, Live, and Installer options](/assets/img/posts/libreelec-hades-boot-menu.svg)
 *Run keeps your internal disks hidden. Installer erases a disk, and it asks twice first. (Screenshot: LibreELEC Hades project)*
 
 A few details I appreciate. Started from USB, Hades hides the PC's internal disks unless you pick the read-only entry. Secure Boot can stay on if you tick the installer's Secure Boot option and enroll its key once on first start. Updates are signed, never install by themselves, and Samba is off until you turn it on. For a one-developer project, the safety posture is better than plenty of commercial boxes I could name.

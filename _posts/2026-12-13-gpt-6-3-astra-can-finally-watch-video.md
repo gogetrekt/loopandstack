@@ -6,8 +6,8 @@ tags: [openai, gpt-6-3-astra, chatgpt, video-understanding, codex, github-copilo
 description: "GPT-6.3 Astra hears sound and watches motion directly, and answers questions about hour-long video for about 20x less. Here is where it works, and where it does not."
 author: daniel
 image:
-  path: /assets/img/posts/gpt-6-3-astra-video-lead-v2.svg
-  alt: "A tennis rally on Wimbledon's Centre Court seen from high behind the baseline, the kind of single-camera footage GPT-6.3 Astra analyzed in OpenAI's demo (Photo: Wikimedia Commons)"
+  path: /assets/img/posts/gpt-6-3-astra-video-lead-v3.svg
+  alt: "OpenAI's GPT-6.3 Astra visual: a strip of video frames over an audio waveform, one segment highlighted where the model looks closer (Image: OpenAI)"
 og_image: /assets/og/gpt-6-3-astra-can-finally-watch-video.png
 faq:
   - q: "Can ChatGPT watch a video I upload?"
@@ -30,13 +30,13 @@ Until now, asking an OpenAI model about a recording meant doing the watching you
 
 [OpenAI says](https://openai.com/index/introducing-gpt-6-3-astra/) GPT-6.3 Astra processes sound directly as tokens, so it can pick up changes in a speaker's tone and background sounds a transcript would drop. In video it follows movements too subtle to notice in still frames and matches sounds to the action on screen. Two design choices do the heavy lifting. It encodes frames together instead of processing each one alone, which uses fewer tokens. And it can revisit a few seconds of an hour-long video at a higher frame rate, or listen again to a short exchange it half-heard.
 
-The demo OpenAI chose tells you what this is for. They gave Astra an AI-generated tennis rally filmed from one camera behind the server, the view in the photo above. Listening for each racket hit and tracking the players and the ball, the model rebuilt the ball's path in three dimensions, including how high it cleared the net and where it bounced. A transcript of that clip says nothing. The information lives in motion plus sound, which is exactly the gap this model closes.
+The demo OpenAI chose tells you what this is for. They gave Astra an AI-generated tennis rally filmed from one camera behind the server. Listening for each racket hit and tracking the players and the ball, the model rebuilt the ball's path in three dimensions, including how high it cleared the net and where it bounced. A transcript of that clip says nothing. The information lives in motion plus sound, which is exactly the gap this model closes.
 
 ## The number that matters is not accuracy
 
 On LVBench, a benchmark that asks questions about hour-long videos, OpenAI reports GPT-6.3 Astra at 90.6% accuracy, up from 89.5% for GPT-6.2 Astra. That 1.1-point gain is fine and forgettable. The cost figure next to it is not: an estimated $0.26 per answer, down from $5.11. Same answer, roughly twenty times cheaper, because the model stops paying to look at the boring parts.
 
-![LVBench chart comparing GPT-6.3 Astra and GPT-6.2 Astra on accuracy and cost per answer](/assets/img/posts/gpt-6-3-astra-lvbench-chart.svg){: width="350" }
+![LVBench chart comparing GPT-6.3 Astra and GPT-6.2 Astra on accuracy and cost per answer](/assets/img/posts/gpt-6-3-astra-lvbench-chart.svg)
 *Accuracy barely moved. Cost collapsed. (Chart: loop and stack, from OpenAI figures reported at launch)*
 
 Be straight about the sourcing, though. The LVBench figures come from OpenAI's launch materials as reported on December 11 and 12. No independent evaluator has reproduced them, and OpenAI has not published which reasoning setting produced the 26-cent figure. Treat $0.26 as an estimate on OpenAI's chosen test, not a price list. The direction still makes mechanical sense: selective reading plus frame compression should cost far less than processing an hour frame by frame, and the API charges only for what the model reads.
@@ -61,7 +61,7 @@ Where does this earn its keep? Screen recordings first: record a bug, ask what c
 
 Through the Responses API, video runs through a native `video_read` tool. Upload the file through the Files API with `purpose` set to `user_data`, reference it in the request, and the model decides which segments to inspect. The response includes every `video_read_call` it issued: which seconds, at what frame rate, and whether it wanted the audio. That audit trail is the difference between an answer and evidence. If the model nails a timestamp, you can see whether it read that moment or guessed.
 
-![Diagram showing how video_read reads a short segment of an hour-long recording at two frames per second](/assets/img/posts/gpt-6-3-astra-video-read-diagram.svg){: width="350" }
+![Diagram showing how video_read reads a short segment of an hour-long recording at two frames per second](/assets/img/posts/gpt-6-3-astra-video-read-diagram.svg)
 *Find the moment by listening, then spend tokens only there. (Diagram: loop and stack, numbers from OpenAI's video guide)*
 
 OpenAI's [video guide](https://developers.openai.com/api/docs/guides/tools-video-understanding) gives a concrete example: the presenter mentions a price change at 12:30, so the model inspects 12:29 to 12:31 at two frames per second. That is four 768x432 frames, about 1,616 image tokens, plus 40 tokens for two seconds of audio. There is no fee per read, but a segment read twice is billed twice. If footage cannot leave your network, a client-read mode lets your app return the frames and audio the model asks for, keeping the original file on your side.
@@ -76,7 +76,7 @@ GitHub made GPT-6.3 Astra generally available in Copilot on December 11 for Pro+
 
 Astra is also, per OpenAI, its best model yet at creating and editing video, following storyboards more closely and making precise scene changes. I am more skeptical of generated-video claims than of analysis claims, since a demo reel is cherry-picked by definition. But the pairing is logical: a model that can watch a rough cut can be handed notes on its own output.
 
-![A coastal scene with a glass bathhouse and a castle-like hotel, from a video created with GPT-6.3 Astra](/assets/img/posts/gpt-6-3-astra-video-scene.svg){: width="350" }
+![A coastal scene with a glass bathhouse and a castle-like hotel, from a video created with GPT-6.3 Astra](/assets/img/posts/gpt-6-3-astra-video-scene.svg)
 *A frame from Astra's creative work: it now edits scenes as well as watching them. (Image: OpenAI)*
 
 ## Should you try it now?

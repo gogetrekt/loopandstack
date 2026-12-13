@@ -46,7 +46,7 @@ You have probably seen the 290 MB figure. It comes from an early Windows build V
 
 The measurement we do have comes from [Notebookcheck](https://www.notebookcheck.net/Discord-opens-early-access-to-its-Rust-based-Phoenix-client-to-Nitro-subscribers-including-on-Android.1474745.0.html), which ran the early-access Android build on a Xiaomi 17 and read memory with Android's own tooling. Phoenix averaged 479 MB against 663 MB for the current app, a drop of 184 MB or about 28%. Just after a fresh launch it used 436 MB, which Notebookcheck put at 30% to 38% below the old app after its own restart.
 
-![Bar chart of Notebookcheck memory measurements: Phoenix averaged 479 MB against 663 MB for the current Discord app, while graphics memory rose](/assets/img/posts/discord-phoenix-memory-chart.svg){: width="350" }
+![Bar chart of Notebookcheck memory measurements: Phoenix averaged 479 MB against 663 MB for the current Discord app, while graphics memory rose](/assets/img/posts/discord-phoenix-memory-chart.svg)
 *The independent test: a real saving, and a real trade-off in graphics memory. (Chart: loop and stack, from Notebookcheck figures)*
 
 Notice the second half of that chart. Phoenix used more memory for graphics rendering, 86 to 103 MB against 36 to 44 MB, because the interface is drawn natively on the GPU instead of by a web view. The total still fell by more than a quarter, and Notebookcheck found the build stable and noticeably more responsive, including proper support for Android's predictive back gesture. But anyone promising you a free lunch in every column is selling something. Native rendering moves work to the GPU. On a phone that is mostly fine. On an old laptop with weak integrated graphics, it is worth watching, and nobody has published that test yet.
@@ -63,7 +63,7 @@ Switching takes under a minute:
 2. Type Phoenix in the settings search bar and open the Phoenix page.
 3. Select Switch to Phoenix. Discord restarts into the new client.
 
-![Discord settings showing the Phoenix page with a Switch to Phoenix button](/assets/img/posts/discord-phoenix-switch.svg){: width="350" }
+![Discord settings showing the Phoenix page with a Switch to Phoenix button](/assets/img/posts/discord-phoenix-switch.svg)
 *The whole migration is one button, per device. (Screenshot: Discord)*
 
 The switch applies only to the device in front of you, so your phone and your PC can run different clients while you test. Servers, messages, and settings carry over. Switching back is the same page and a Switch Back button, which makes this about as low-risk as early access gets.
@@ -81,7 +81,7 @@ Discord calls this early access and tells you to expect rough edges, and for onc
 
 The bug-report flow deserves a look too. Phoenix has a built-in feedback form, and its Attach logs toggle is on by default. Discord is upfront that those logs may include the recent servers and channels you visited, and you can turn the toggle off before sending. I would. Diagnostic logs are genuinely useful for fixing a beta, but "useful" and "automatic" are different things, and you should be the one deciding.
 
-![Discord Phoenix settings showing the Switch Back button for returning to the old client](/assets/img/posts/discord-phoenix-switch-back.svg){: width="350" }
+![Discord Phoenix settings showing the Switch Back button for returning to the old client](/assets/img/posts/discord-phoenix-switch-back.svg)
 *Switch Back is right there if Phoenix misbehaves. (Screenshot: Discord)*
 
 The deeper risks are the ones [Ars Technica](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) flagged, and they are about maturity rather than bugs. GPUI is still pre-1.0, and its own documentation warns there will often be breaking changes between versions. That is manageable for Discord, which has the engineers to absorb it, but it means Phoenix's foundation will keep shifting under it for a while. Accessibility is the sharper concern. Chromium brought years of mature screen-reader support with it. GPUI exposes interface elements through AccessKit instead, and Zed's documentation still describes its accessible mode as experimental and incomplete. If you rely on a screen reader or other accessibility tools in Discord, Phoenix may not match the old app yet, and Discord has not published an accessibility audit to prove otherwise. That is the group I would tell to wait, full stop.
