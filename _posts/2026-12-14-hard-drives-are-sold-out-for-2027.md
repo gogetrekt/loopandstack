@@ -36,8 +36,8 @@ Two details from Romano matter for your wallet. Seagate's cost-per-terabyte impr
 
 Here is where the shortage lands on a home buyer. It does not land evenly.
 
-![Bar chart of price per terabyte in December 2026: new 16TB and 20TB NAS drives at $25.00 and $28.94, recertified 24TB and 28TB enterprise drives at $31.21 and $32.82, new 24TB and 26TB at $48.29 and $51.88](/assets/img/posts/hard-drives-sold-out-2027-price-cliff-v3.svg)
-*The per-terabyte cliff. The sizes data centers want are the sizes that doubled. (Chart: loop and stack, data from The Benchmarque audit, December 12 to 13, 2026)*
+![Bar chart of price per terabyte in December 2026: new 16TB and 20TB NAS drives at $25.00 and $28.94, recertified 24TB and 28TB enterprise drives at $31.21 and $32.82, new 24TB and 26TB at $48.29 and $51.88](/assets/img/posts/hard-drives-sold-out-2027-price-cliff-v4.svg)
+*The per-terabyte cliff. The sizes data centers want are the sizes that doubled. Street prices move daily and vary by seller; recertified drives carry a 3-year seller warranty, new NAS drives 5 years from the maker. (Chart: loop and stack, data from The Benchmarque audit, December 12 to 13, 2026)*
 
 [A December 12 audit by The Benchmarque](https://thebenchmarque.com/articles/2026-12-13-seagate-no-price-ceiling-2027-sold-out-nas-hdd-price-audit), using ServerPartDeals listings checked December 13, found new 16TB and 20TB NAS drives at $25.00 and $28.94 per terabyte. Step up to new 24TB or 26TB and the same terabyte costs $48.29 to $51.88. Hard drives used to work the other way: bigger drives packed more data per platter, so the largest consumer drive was usually the best value. That logic inverted when hyperscalers started taking every high-capacity unit off the line under contract. The 24TB-and-up sizes are the ones AI data centers buy, so the 24TB-and-up sizes carry the premium.
 

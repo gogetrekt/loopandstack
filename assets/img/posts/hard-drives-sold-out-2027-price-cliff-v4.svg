@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="515" viewBox="0 0 760 515" role="img" aria-label="Bar chart of hard drive price per terabyte in December 2026, showing a sharp jump for new drives above 20TB">
+  <rect width="760" height="515" fill="#10151d"/>
+  <text x="380" y="38" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2e7cf">Price per terabyte, December 2026</text>
+  <text x="380" y="64" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#b9c4d4">New NAS drives vs recertified enterprise drives</text>
+  <text x="380" y="86" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#b9c4d4">(ServerPartDeals listings, Dec 12 to 13)</text>
+  <g font-family="sans-serif">
+    <text x="70" y="112" font-size="17" fill="#d9b26a">Dashed line: Seagate average revenue, about $19/TB</text>
+    <line x1="70" y1="120" x2="70" y2="430" stroke="#3a4a5f" stroke-width="2"/>
+    <line x1="70" y1="430" x2="740" y2="430" stroke="#3a4a5f" stroke-width="2"/>
+    <g stroke="#26303f" stroke-width="1">
+      <line x1="70" y1="372" x2="740" y2="372"/>
+      <line x1="70" y1="314" x2="740" y2="314"/>
+      <line x1="70" y1="256" x2="740" y2="256"/>
+      <line x1="70" y1="198" x2="740" y2="198"/>
+      <line x1="70" y1="140" x2="740" y2="140"/>
+    </g>
+    <g font-size="17" fill="#8fa0b5">
+      <text x="60" y="435" text-anchor="end">$0</text>
+      <text x="60" y="377" text-anchor="end">$10</text>
+      <text x="60" y="319" text-anchor="end">$20</text>
+      <text x="60" y="261" text-anchor="end">$30</text>
+      <text x="60" y="203" text-anchor="end">$40</text>
+      <text x="60" y="145" text-anchor="end">$50</text>
+    </g>
+    <line x1="70" y1="320" x2="740" y2="320" stroke="#d9b26a" stroke-width="2" stroke-dasharray="7 5"/>
+    <g>
+      <rect x="93" y="285" width="66" height="145" fill="#4fa08a"/>
+      <text x="126" y="277" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$25.00</text>
+      <text x="126" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">IronWolf Pro</text>
+      <text x="126" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">16TB</text>
+      <text x="126" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">new</text>
+    </g>
+    <g>
+      <rect x="205" y="262" width="66" height="168" fill="#4fa08a"/>
+      <text x="238" y="254" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$28.94</text>
+      <text x="238" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">WD Red Pro</text>
+      <text x="238" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">20TB</text>
+      <text x="238" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">new</text>
+    </g>
+    <g>
+      <rect x="316" y="249" width="66" height="181" fill="#7a8fb0"/>
+      <text x="349" y="241" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$31.21</text>
+      <text x="349" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">Ultrastar</text>
+      <text x="349" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">HC580 24TB</text>
+      <text x="349" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">recertified</text>
+    </g>
+    <g>
+      <rect x="428" y="240" width="66" height="190" fill="#7a8fb0"/>
+      <text x="461" y="232" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$32.82</text>
+      <text x="461" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">Seagate Exos</text>
+      <text x="461" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">28TB</text>
+      <text x="461" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">recertified</text>
+    </g>
+    <g>
+      <rect x="540" y="150" width="66" height="280" fill="#c25b4e"/>
+      <text x="573" y="142" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$48.29</text>
+      <text x="573" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">IronWolf Pro</text>
+      <text x="573" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">24TB</text>
+      <text x="573" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">new</text>
+    </g>
+    <g>
+      <rect x="651" y="129" width="66" height="301" fill="#c25b4e"/>
+      <text x="684" y="121" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffffff">$51.88</text>
+      <text x="684" y="454" text-anchor="middle" font-size="17" fill="#d7dee8">WD Red Pro</text>
+      <text x="684" y="476" text-anchor="middle" font-size="17" fill="#d7dee8">26TB</text>
+      <text x="684" y="498" text-anchor="middle" font-size="17" fill="#d7dee8">new</text>
+    </g>
+  </g>
+</svg>
