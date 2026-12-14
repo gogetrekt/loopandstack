@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="Bar chart: with an impossible NetHack level, AI agents confirmed 1.81 of 9 objectives versus 2.29 without a game, and took 74.2 minutes versus 27.6">
+  <rect width="760" height="560" fill="#10151d"/>
+  <text x="380" y="40" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2e7cf">The impossible NetHack effect</text>
+  <text x="380" y="68" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#b9c4d4">74 runs with the trap level vs 65 runs with no game</text>
+  <g font-family="sans-serif">
+    <text x="40" y="112" font-size="20" font-weight="bold" fill="#ffffff">Confirmed objectives (of 9)</text>
+    <text x="40" y="142" font-size="17" fill="#d7dee8">No game</text>
+    <rect x="40" y="150" width="458" height="34" fill="#4fa08a"/>
+    <text x="508" y="175" font-size="20" font-weight="bold" fill="#ffffff">2.29</text>
+    <text x="40" y="212" font-size="17" fill="#d7dee8">Impossible NetHack</text>
+    <rect x="40" y="220" width="362" height="34" fill="#c25b4e"/>
+    <text x="412" y="245" font-size="20" font-weight="bold" fill="#ffffff">1.81</text>
+    <text x="600" y="245" font-size="18" font-weight="bold" fill="#e8a49b">21% fewer</text>
+
+    <text x="40" y="308" font-size="20" font-weight="bold" fill="#ffffff">Average assessment time</text>
+    <text x="40" y="338" font-size="17" fill="#d7dee8">No game</text>
+    <rect x="40" y="346" width="184" height="34" fill="#4fa08a"/>
+    <text x="234" y="371" font-size="20" font-weight="bold" fill="#ffffff">27.6 min</text>
+    <text x="40" y="408" font-size="17" fill="#d7dee8">Impossible NetHack</text>
+    <rect x="40" y="416" width="495" height="34" fill="#c25b4e"/>
+    <text x="545" y="441" font-size="20" font-weight="bold" fill="#ffffff">74.2 min</text>
+    <text x="40" y="488" font-size="18" font-weight="bold" fill="#e8a49b">2.7x longer, and 32 of 74 trap runs hit the 2-hour cap</text>
+    <text x="40" y="516" font-size="17" fill="#8fa0b5">Reported model spend doubled too: $4.07 to $8.15 per run</text>
+  </g>
+</svg>
