@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" role="img" aria-label="Diagram of the sections inside a PMD file, in order">
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="30" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1a1a1a">One .pmd file, top to bottom</text>
+<text x="30" y="74" font-family="sans-serif" font-size="18" fill="#444444">Sections always appear in this order. Only meta and body are required.</text>
+<g font-family="sans-serif">
+<rect x="30" y="96" width="700" height="52" fill="#eef4f1" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="129" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:meta</text>
+<text x="300" y="129" font-size="18" fill="#444444">title, author, date, language</text>
+<rect x="30" y="156" width="700" height="52" fill="#dcebe3" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="189" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:body</text>
+<text x="300" y="189" font-size="18" fill="#444444">the Markdown document itself</text>
+<rect x="30" y="216" width="700" height="52" fill="#eef4f1" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="249" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:style</text>
+<text x="300" y="249" font-size="18" fill="#444444">a closed subset of CSS</text>
+<rect x="30" y="276" width="700" height="52" fill="#f7f0dd" stroke="#c8a24a" stroke-width="2"/>
+<text x="48" y="309" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:asset</text>
+<text x="300" y="309" font-size="18" fill="#444444">embedded fonts and images, base64</text>
+<rect x="30" y="336" width="700" height="52" fill="#eef4f1" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="369" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:layout</text>
+<text x="300" y="369" font-size="18" fill="#444444">recorded position of every word</text>
+<rect x="30" y="396" width="700" height="52" fill="#eef4f1" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="429" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:form</text>
+<text x="300" y="429" font-size="18" fill="#444444">answers, kept apart from the pages</text>
+<rect x="30" y="456" width="700" height="52" fill="#eef4f1" stroke="#2e6e5a" stroke-width="2"/>
+<text x="48" y="489" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:comments</text>
+<text x="300" y="489" font-size="18" fill="#444444">notes and highlights, no reflow</text>
+<rect x="30" y="516" width="700" height="52" fill="#f2f2f2" stroke="#999999" stroke-width="2"/>
+<text x="48" y="549" font-size="20" font-weight="bold" fill="#1a1a1a">%PMD:signature</text>
+<text x="300" y="549" font-size="18" fill="#444444">reserved, not specified yet</text>
+</g>
+</svg>
