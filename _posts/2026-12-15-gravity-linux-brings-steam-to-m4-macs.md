@@ -66,9 +66,9 @@ Here is the table the front page should lead with. It comes straight from the re
 
 | Status | Models |
 | --- | --- |
-| Tested by the core team | M4 Mac mini, 13-inch M4 MacBook Air, 16-inch M4 Max MacBook Pro, MacBook Neo |
-| Community-tested only | 15-inch M4 MacBook Air, M4 Pro Mac mini |
-| Untested, Developer Mode required | Every other M4 Mac, including all iMacs and all 14-inch MacBook Pros |
+| Core-team tested | M4 Mac mini<br>13-inch M4 MacBook Air<br>16-inch M4 Max MacBook Pro<br>MacBook Neo |
+| Community-tested | 15-inch M4 MacBook Air<br>M4 Pro Mac mini |
+| Untested (Developer Mode) | Every other M4 Mac,<br>including all iMacs and<br>all 14-inch MacBook Pros |
 
 The team's own wording for the untested group is admirably blunt: support is "based on extrapolating what should exist based off what we can tell from data alone." Extrapolation is a reasonable way to ship an alpha. It is not a reasonable thing to install on the only computer you own without understanding that you just volunteered as the hardware lab. The project estimates $10,000 in sponsorship would buy the machines needed to test the full M4, M5, and M6 range properly, which tells you the constraint is hardware access, not effort.
 
