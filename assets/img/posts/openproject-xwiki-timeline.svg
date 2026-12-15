@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" role="img" aria-label="Timeline: December 8 2026 co-funding announcement, critical features through 2027, March 30 2028 Atlassian stops Data Center sales to existing customers, March 28 2029 Data Center end of life and read-only">
+  <rect width="760" height="600" fill="#ffffff"/>
+  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1a1a2e">The road to March 2029</text>
+  <text x="40" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#555555">Why the funding lands now, not later</text>
+  <line x1="78" y1="130" x2="78" y2="540" stroke="#c9d4e3" stroke-width="4"/>
+  <circle cx="78" cy="152" r="12" fill="#1f7a3d"/>
+  <text x="118" y="148" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a2e">Dec 8, 2026</text>
+  <text x="118" y="176" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">TOSIT and Cigref announce the co-funding deal</text>
+  <text x="118" y="200" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">12 organizations signed, per XWiki</text>
+  <circle cx="78" cy="272" r="12" fill="#1f7a3d"/>
+  <text x="118" y="268" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a2e">Through 2027</text>
+  <text x="118" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">Member-critical features ship in successive</text>
+  <text x="118" y="320" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">releases, leaving time to migrate</text>
+  <circle cx="78" cy="392" r="12" fill="#b8860b"/>
+  <text x="118" y="388" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a2e">Mar 30, 2028</text>
+  <text x="118" y="416" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">Atlassian stops selling Data Center licenses</text>
+  <text x="118" y="440" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">and expansions to existing customers</text>
+  <circle cx="78" cy="512" r="12" fill="#b02a2a"/>
+  <text x="118" y="508" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a2e">Mar 28, 2029</text>
+  <text x="118" y="536" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">Data Center end of life: licenses expire,</text>
+  <text x="118" y="560" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#333333">Jira and Confluence turn read-only</text>
+</svg>
