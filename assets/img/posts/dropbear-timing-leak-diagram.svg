@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="'DejaVu Sans', sans-serif">
+  <rect width="760" height="430" fill="#0d141c"/>
+  <text x="380" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#e8eef4">How the timing leak works</text>
+  <text x="380" y="74" text-anchor="middle" font-size="17" fill="#9fb3c8">Each ECDSA signature picks a random nonce. The old code counted its limbs.</text>
+
+  <text x="60" y="122" font-size="19" font-weight="bold" fill="#7fd08a">Normal nonce</text>
+  <g>
+    <rect x="60" y="136" width="120" height="46" rx="6" fill="#1d3a24" stroke="#7fd08a" stroke-width="2"/>
+    <rect x="184" y="136" width="120" height="46" rx="6" fill="#1d3a24" stroke="#7fd08a" stroke-width="2"/>
+    <rect x="308" y="136" width="120" height="46" rx="6" fill="#1d3a24" stroke="#7fd08a" stroke-width="2"/>
+    <rect x="432" y="136" width="120" height="46" rx="6" fill="#1d3a24" stroke="#7fd08a" stroke-width="2"/>
+    <rect x="556" y="136" width="120" height="46" rx="6" fill="#1d3a24" stroke="#7fd08a" stroke-width="2"/>
+    <text x="368" y="166" text-anchor="middle" font-size="17" fill="#e8eef4">5 limbs of work</text>
+  </g>
+  <text x="60" y="212" font-size="17" fill="#9fb3c8">Signature returns at the usual time.</text>
+
+  <text x="60" y="262" font-size="19" font-weight="bold" fill="#f0a35e">Nonce with a zero top limb</text>
+  <g>
+    <rect x="60" y="276" width="120" height="46" rx="6" fill="#3a2a1d" stroke="#f0a35e" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="120" y="306" text-anchor="middle" font-size="17" fill="#f0a35e">skipped</text>
+    <rect x="184" y="276" width="120" height="46" rx="6" fill="#3a2a1d" stroke="#f0a35e" stroke-width="2"/>
+    <rect x="308" y="276" width="120" height="46" rx="6" fill="#3a2a1d" stroke="#f0a35e" stroke-width="2"/>
+    <rect x="432" y="276" width="120" height="46" rx="6" fill="#3a2a1d" stroke="#f0a35e" stroke-width="2"/>
+    <rect x="556" y="276" width="120" height="46" rx="6" fill="#3a2a1d" stroke="#f0a35e" stroke-width="2"/>
+    <text x="430" y="306" text-anchor="middle" font-size="17" fill="#e8eef4">4 limbs of work</text>
+  </g>
+  <text x="60" y="352" font-size="17" fill="#9fb3c8">Signature returns about 200 microseconds early. That gap is measurable</text>
+  <text x="60" y="378" font-size="17" fill="#9fb3c8">over a network, and enough early signatures rebuild the private key.</text>
+</svg>
