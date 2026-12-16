@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="504" viewBox="0 0 760 504" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="504" fill="#ffffff"/>
+<text x="24" y="46" font-size="27" font-weight="bold" fill="#14202e">Siri AI daily limit by iCloud+ plan</text>
+<text x="24" y="78" font-size="18" fill="#4a5a6a">Relative to the standard device limit, per Apple</text>
+<text x="24" y="136" font-size="19" font-weight="bold" fill="#14202e">Free / 50 GB</text>
+<text x="736" y="136" font-size="20" font-weight="bold" fill="#8aa5bd" text-anchor="end">1x standard</text>
+<rect x="24" y="144" width="36" height="22" rx="4" fill="#8aa5bd"/>
+<text x="24" y="202" font-size="19" font-weight="bold" fill="#14202e">iCloud+ 200 GB</text>
+<text x="736" y="202" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">up to 2x</text>
+<rect x="24" y="210" width="71" height="22" rx="4" fill="#2e6da4"/>
+<text x="24" y="268" font-size="19" font-weight="bold" fill="#14202e">iCloud+ 2 TB</text>
+<text x="736" y="268" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">up to 5x</text>
+<rect x="24" y="276" width="178" height="22" rx="4" fill="#2e6da4"/>
+<text x="24" y="334" font-size="19" font-weight="bold" fill="#14202e">iCloud+ 6 TB</text>
+<text x="736" y="334" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">up to 10x</text>
+<rect x="24" y="342" width="356" height="22" rx="4" fill="#2e6da4"/>
+<text x="24" y="400" font-size="19" font-weight="bold" fill="#14202e">iCloud+ 12 TB</text>
+<text x="736" y="400" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">up to 20x</text>
+<rect x="24" y="408" width="712" height="22" rx="4" fill="#2e6da4"/>
+<text x="24" y="490" font-size="17" fill="#4a5a6a">Apple does not publish the base number of requests.</text>
+</svg>

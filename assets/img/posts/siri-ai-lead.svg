@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<defs><radialGradient id="orb" cx="35%" cy="35%" r="80%"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="45%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#f472b6"/></radialGradient></defs>
+<rect width="1200" height="630" fill="#0b1220"/>
+<text x="70" y="150" font-size="52" font-weight="bold" fill="#f4f7fb">Siri AI now acts</text>
+<text x="70" y="212" font-size="52" font-weight="bold" fill="#f4f7fb">inside your apps</text>
+<text x="70" y="266" font-size="30" fill="#9fb3c8">iOS 27.3 · 30+ new app actions</text>
+<rect x="70" y="310" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="100" cy="338" r="10" fill="#3b82f6"/>
+<text x="122" y="347" font-size="24" fill="#e8f0f7">Mail</text>
+<rect x="255" y="310" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="285" cy="338" r="10" fill="#ef4444"/>
+<text x="307" y="347" font-size="24" fill="#e8f0f7">Calendar</text>
+<rect x="440" y="310" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="470" cy="338" r="10" fill="#22c55e"/>
+<text x="492" y="347" font-size="24" fill="#e8f0f7">Messages</text>
+<rect x="70" y="384" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="100" cy="412" r="10" fill="#60a5fa"/>
+<text x="122" y="421" font-size="24" fill="#e8f0f7">Files</text>
+<rect x="255" y="384" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="285" cy="412" r="10" fill="#f59e0b"/>
+<text x="307" y="421" font-size="24" fill="#e8f0f7">Photos</text>
+<rect x="440" y="384" width="168" height="56" rx="28" fill="#16202c" stroke="#2c3e50" stroke-width="2"/>
+<circle cx="470" cy="412" r="10" fill="#38bdf8"/>
+<text x="492" y="421" font-size="24" fill="#e8f0f7">Safari</text>
+<text x="70" y="522" font-size="29" fill="#c7d6e6">Up to 1,000 items per request</text>
+<text x="70" y="562" font-size="29" fill="#c7d6e6">Still beta · iPhone 15 Pro+</text>
+<rect x="740" y="36" width="380" height="558" rx="44" fill="#111827" stroke="#3a4a5f" stroke-width="4"/>
+<rect x="756" y="52" width="348" height="526" rx="32" fill="#f7f9fc"/>
+<rect x="870" y="64" width="120" height="24" rx="12" fill="#111827"/>
+<circle cx="930" cy="146" r="42" fill="url(#orb)"/>
+<text x="930" y="214" font-size="22" font-weight="bold" fill="#14202e" text-anchor="middle">Siri AI</text>
+<rect x="804" y="236" width="286" height="100" rx="20" fill="#2e6da4"/>
+<text x="828" y="276" font-size="26" fill="#ffffff">Move school emails</text>
+<text x="828" y="312" font-size="26" fill="#ffffff">to Family</text>
+<rect x="776" y="354" width="308" height="140" rx="20" fill="#ffffff" stroke="#d7e0ea" stroke-width="2"/>
+<text x="798" y="398" font-size="30" font-weight="bold" fill="#14202e">Done in Mail</text>
+<text x="798" y="440" font-size="27" fill="#2f7d32">47 emails moved</text>
+<text x="798" y="474" font-size="24" fill="#4a5a6a">Undo available</text>
+<rect x="776" y="512" width="308" height="66" rx="18" fill="#eef3f9"/>
+<text x="798" y="554" font-size="25" fill="#14202e">Calendar: moved to 3 p.m.</text>
+</svg>

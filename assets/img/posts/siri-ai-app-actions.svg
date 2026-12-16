@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="652" viewBox="0 0 760 652" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="652" fill="#ffffff"/>
+<text x="24" y="46" font-size="27" font-weight="bold" fill="#14202e">New Siri AI actions in Apple apps</text>
+<text x="24" y="78" font-size="18" fill="#4a5a6a">Examples Apple lists for iOS 27.3 (30+ actions in total)</text>
+<rect x="24" y="118" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="118" width="10" height="68" rx="5" fill="#ef4444"/>
+<text x="52" y="148" font-size="20" font-weight="bold" fill="#14202e">Calendar</text>
+<text x="52" y="174" font-size="18" fill="#33475c">“Move my 2 p.m. meeting to 3 p.m.”</text>
+<rect x="24" y="202" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="202" width="10" height="68" rx="5" fill="#3b82f6"/>
+<text x="52" y="232" font-size="20" font-weight="bold" fill="#14202e">Mail</text>
+<text x="52" y="258" font-size="18" fill="#33475c">“Flag all emails from Katie's school.”</text>
+<rect x="24" y="286" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="286" width="10" height="68" rx="5" fill="#22c55e"/>
+<text x="52" y="316" font-size="20" font-weight="bold" fill="#14202e">Messages</text>
+<text x="52" y="342" font-size="18" fill="#33475c">“Send Mom a message tomorrow at 8 a.m.”</text>
+<rect x="24" y="370" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="370" width="10" height="68" rx="5" fill="#60a5fa"/>
+<text x="52" y="400" font-size="20" font-weight="bold" fill="#14202e">Files</text>
+<text x="52" y="426" font-size="18" fill="#33475c">“Organize my Downloads folder by content.”</text>
+<rect x="24" y="454" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="454" width="10" height="68" rx="5" fill="#f59e0b"/>
+<text x="52" y="484" font-size="20" font-weight="bold" fill="#14202e">Photos</text>
+<text x="52" y="510" font-size="18" fill="#33475c">“Favorite all the photos from last week's hike.”</text>
+<rect x="24" y="538" width="712" height="68" rx="12" fill="#f2f6fb"/>
+<rect x="24" y="538" width="10" height="68" rx="5" fill="#38bdf8"/>
+<text x="52" y="568" font-size="20" font-weight="bold" fill="#14202e">Safari</text>
+<text x="52" y="594" font-size="18" fill="#33475c">“Create a tab group from those hotel recs.”</text>
+</svg>
