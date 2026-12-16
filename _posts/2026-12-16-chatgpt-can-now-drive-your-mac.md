@@ -28,8 +28,8 @@ My verdict up front: this is the first computer-use feature I would actually lea
 
 Older computer use, OpenAI's own included, worked in turns: request a screenshot, send it to the model, act, request a new screenshot to see what happened. Every step waited for the last one. Skydive streams instead. Your desktop goes to the model as continuous video, including while actions are still running, and your voice arrives as a stream of audio tokens rather than a finished recording. That is why it can start on step one of a task before you have finished describing step three.
 
-![Diagram comparing the old screenshot loop with Skydive: previous computer use requests a screenshot, sends it, acts, then takes a new screenshot, while Skydive streams live video and live audio continuously as the model acts](/assets/img/posts/chatgpt-skydive-live-video.svg)
-*The architectural change in one picture. The old loop sees stills; Skydive sees motion and hears you in real time (Image: OpenAI).*
+![Diagram comparing the old screenshot loop with Skydive: previous computer use requests a screenshot, sends it, acts, then takes a new screenshot, while Skydive streams live video and live audio continuously as the model acts](/assets/img/posts/chatgpt-skydive-live-video-v2.svg)
+*The architectural change in one picture. The old loop sees stills; Skydive sees motion and hears you in real time (Diagram: loop and stack, after OpenAI).*
 
 Two consequences matter more than the speed headline. First, Skydive can guide instead of act. It overlays pointers, drawings and text on your screen, so you can ask where a setting lives and it circles the control, then say "do it for me" and it takes the cursor. If you are learning software you will use again, guide mode teaches you the tool. Act mode just does the chore. I would use guide mode far more than OpenAI's marketing suggests.
 
@@ -49,12 +49,12 @@ This is where the story gets less fun. Skydive is rolling out to Pro users outsi
 
 | Plan | Skydive at launch |
 | --- | --- |
-| Pro 100 ($100/mo), outside EEA/UK/Switzerland | Yes |
-| Pro 200 ($200/mo), outside EEA/UK/Switzerland | Yes |
-| Pro 500 ($500/mo), outside EEA/UK/Switzerland | Yes, plus Fastest speed |
-| Business Premium seat | Yes, worldwide |
-| Free, Go, Plus, Business Standard | No |
-| Windows, any plan | Not yet, no date given |
+| Pro 100 ($100/mo),<br>outside EEA/UK/Switzerland | Yes |
+| Pro 200 ($200/mo),<br>outside EEA/UK/Switzerland | Yes |
+| Pro 500 ($500/mo),<br>outside EEA/UK/Switzerland | Yes, plus<br>Fastest speed |
+| Business Premium seat | Yes,<br>worldwide |
+| Free, Go, Plus,<br>Business Standard | No |
+| Windows, any plan | Not yet,<br>no date given |
 
 You also need macOS 26 or later. That requirement is quietly brutal: an older Mac that cannot update will not run Skydive no matter what plan you pay for, and OpenAI's getting-started steps do not shout about it. If you are in Indonesia, Pro access outside the excluded regions includes you in principle, but the rollout is gradual. Update the app, look for the Skydive icon at the bottom-left of the sidebar, and if it is missing after a quit-and-reopen, your account has not been reached yet. [MacRumors has the same checklist](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/) from launch day.
 

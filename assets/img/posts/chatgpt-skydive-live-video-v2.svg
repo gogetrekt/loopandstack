@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1060" viewBox="0 0 760 1060" role="img" aria-label="Diagram comparing the old screenshot loop with Skydive live video and audio streaming">
+<rect width="760" height="1060" fill="#ffffff"/>
+<rect x="16" y="16" width="728" height="492" rx="16" fill="#f4f4f5" stroke="none" stroke-width="1.5"/>
+<text x="40" y="66" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#111111" text-anchor="start">Previous computer use</text>
+<text x="40" y="100" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#111111" text-anchor="start">Screenshots and actions happen</text>
+<text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#111111" text-anchor="start">one step at a time</text>
+<rect x="40" y="152" width="680" height="66" rx="10" fill="#e8f0fe" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="380" y="194" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#111111" text-anchor="middle">Input · Request screenshot</text>
+<line x1="380" y1="218" x2="380" y2="233" stroke="#111111" stroke-width="2.5"/>
+<polygon points="374,231 386,231 380,240" fill="#111111"/>
+<rect x="40" y="240" width="680" height="66" rx="10" fill="#e8f0fe" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="380" y="282" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#111111" text-anchor="middle">Input · Send screenshot</text>
+<line x1="380" y1="306" x2="380" y2="321" stroke="#111111" stroke-width="2.5"/>
+<polygon points="374,319 386,319 380,328" fill="#111111"/>
+<rect x="40" y="328" width="680" height="66" rx="10" fill="#5b9cf5" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="380" y="370" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#0b2a52" text-anchor="middle">Action</text>
+<line x1="380" y1="394" x2="380" y2="409" stroke="#111111" stroke-width="2.5"/>
+<polygon points="374,407 386,407 380,416" fill="#111111"/>
+<rect x="40" y="416" width="680" height="66" rx="10" fill="#e8f0fe" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="380" y="458" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#111111" text-anchor="middle">Input · New screenshot</text>
+<rect x="16" y="528" width="728" height="516" rx="16" fill="#f4f4f5" stroke="none" stroke-width="1.5"/>
+<text x="40" y="578" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" fill="#111111" text-anchor="start">Skydive</text>
+<text x="40" y="612" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#111111" text-anchor="start">Live video and voice stream</text>
+<text x="40" y="640" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#111111" text-anchor="start">continuously as the model acts</text>
+<rect x="40" y="664" width="150" height="84" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="115" y="715" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#111111" text-anchor="middle">Live Video</text>
+<rect x="40" y="776" width="150" height="84" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="115" y="827" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#111111" text-anchor="middle">Live Audio</text>
+<rect x="40" y="888" width="150" height="84" rx="10" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="115" y="939" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#111111" text-anchor="middle">Model</text>
+<rect x="202" y="664" width="518" height="84" rx="10" fill="#e8f0fe" stroke="#9aa0a6" stroke-width="1.5"/>
+<rect x="222" y="682" width="104" height="48" rx="6" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.2"/>
+<circle cx="242" cy="698" r="7" fill="#5b9cf5"/>
+<path d="M 226 726 Q 252 710 274 722 T 322 720 L 322 728 L 226 728 Z" fill="#5b9cf5"/>
+<rect x="348" y="682" width="104" height="48" rx="6" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.2"/>
+<circle cx="368" cy="698" r="7" fill="#5b9cf5"/>
+<path d="M 352 726 Q 378 710 400 722 T 448 720 L 448 728 L 352 728 Z" fill="#5b9cf5"/>
+<rect x="474" y="682" width="104" height="48" rx="6" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.2"/>
+<circle cx="494" cy="698" r="7" fill="#5b9cf5"/>
+<path d="M 478 726 Q 504 710 526 722 T 574 720 L 574 728 L 478 728 Z" fill="#5b9cf5"/>
+<rect x="600" y="682" width="104" height="48" rx="6" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.2"/>
+<circle cx="620" cy="698" r="7" fill="#5b9cf5"/>
+<path d="M 604 726 Q 630 710 652 722 T 700 720 L 700 728 L 604 728 Z" fill="#5b9cf5"/>
+<rect x="202" y="776" width="518" height="84" rx="10" fill="#e8f0fe" stroke="#9aa0a6" stroke-width="1.5"/>
+<line x1="220" y1="805.0" x2="220" y2="831.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="231" y1="806.0" x2="231" y2="830.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="242" y1="811.0" x2="242" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="253" y1="813.0" x2="253" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="264" y1="810.0" x2="264" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="275" y1="808.0" x2="275" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="286" y1="810.0" x2="286" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="297" y1="805.0" x2="297" y2="831.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="308" y1="803.0" x2="308" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="319" y1="813.0" x2="319" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="330" y1="808.0" x2="330" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="341" y1="801.0" x2="341" y2="835.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="352" y1="813.0" x2="352" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="363" y1="810.0" x2="363" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="374" y1="811.0" x2="374" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="385" y1="811.0" x2="385" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="396" y1="810.0" x2="396" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="407" y1="801.0" x2="407" y2="835.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="418" y1="810.0" x2="418" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="429" y1="808.0" x2="429" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="440" y1="811.0" x2="440" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="451" y1="813.0" x2="451" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="462" y1="803.0" x2="462" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="473" y1="810.0" x2="473" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="484" y1="801.0" x2="484" y2="835.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="495" y1="803.0" x2="495" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="506" y1="813.0" x2="506" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="517" y1="803.0" x2="517" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="528" y1="803.0" x2="528" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="539" y1="811.0" x2="539" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="550" y1="813.0" x2="550" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="561" y1="801.0" x2="561" y2="835.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="572" y1="813.0" x2="572" y2="823.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="583" y1="808.0" x2="583" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="594" y1="806.0" x2="594" y2="830.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="605" y1="796.0" x2="605" y2="840.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="616" y1="811.0" x2="616" y2="825.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="627" y1="806.0" x2="627" y2="830.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="638" y1="808.0" x2="638" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="649" y1="810.0" x2="649" y2="826.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="660" y1="803.0" x2="660" y2="833.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="671" y1="796.0" x2="671" y2="840.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="682" y1="808.0" x2="682" y2="828.0" stroke="#111111" stroke-width="2.4"/>
+<line x1="693" y1="806.0" x2="693" y2="830.0" stroke="#111111" stroke-width="2.4"/>
+<rect x="202" y="888" width="164" height="84" rx="10" fill="#5b9cf5" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="284" y="939" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#0b2a52" text-anchor="middle">Action</text>
+<line x1="366" y1="930" x2="378" y2="930" stroke="#111111" stroke-width="2.5"/>
+<rect x="378" y="888" width="164" height="84" rx="10" fill="#5b9cf5" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="460" y="939" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#0b2a52" text-anchor="middle">Action</text>
+<line x1="542" y1="930" x2="554" y2="930" stroke="#111111" stroke-width="2.5"/>
+<rect x="554" y="888" width="164" height="84" rx="10" fill="#5b9cf5" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="636" y="939" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#0b2a52" text-anchor="middle">Action</text>
+</svg>
