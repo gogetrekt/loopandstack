@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#101820"/>
+<rect x="70" y="60" width="1060" height="470" rx="14" fill="#f2f5f8" stroke="#5b7a99" stroke-width="3"/>
+<rect x="70" y="60" width="1060" height="58" rx="14" fill="#2e5f8a"/>
+<text x="100" y="99" font-size="30" font-weight="bold" fill="#ffffff">Oracle VirtualBox Manager</text>
+<text x="1100" y="99" font-size="26" fill="#cfe2f2" text-anchor="end">7.2.24</text>
+<rect x="100" y="150" width="400" height="76" rx="10" fill="#ffffff" stroke="#d5dee7"/>
+<circle cx="132" cy="188" r="12" fill="#1e8449"/>
+<text x="160" y="184" font-size="26" font-weight="bold" fill="#14202e">Ubuntu 24.04</text>
+<text x="160" y="212" font-size="21" fill="#5a6b7a">Running</text>
+<rect x="100" y="242" width="400" height="76" rx="10" fill="#ffffff" stroke="#d5dee7"/>
+<circle cx="132" cy="280" r="12" fill="#8a97a5"/>
+<text x="160" y="276" font-size="26" font-weight="bold" fill="#14202e">Windows 11</text>
+<text x="160" y="304" font-size="21" fill="#5a6b7a">Powered Off</text>
+<rect x="100" y="334" width="400" height="76" rx="10" fill="#ffffff" stroke="#d5dee7"/>
+<circle cx="132" cy="372" r="12" fill="#b7950b"/>
+<text x="160" y="368" font-size="26" font-weight="bold" fill="#14202e">Debian 13</text>
+<text x="160" y="396" font-size="21" fill="#5a6b7a">Saved</text>
+<rect x="100" y="426" width="400" height="76" rx="10" fill="#ffffff" stroke="#d5dee7"/>
+<circle cx="132" cy="464" r="12" fill="#8a97a5"/>
+<text x="160" y="460" font-size="26" font-weight="bold" fill="#14202e">Fedora 43</text>
+<text x="160" y="488" font-size="21" fill="#5a6b7a">Powered Off</text>
+<rect x="540" y="150" width="560" height="330" rx="10" fill="#ffffff" stroke="#d5dee7"/>
+<text x="570" y="195" font-size="26" font-weight="bold" fill="#14202e">Public repo commits per month</text>
+<rect x="600" y="240.0" width="62" height="180.0" rx="5" fill="#2e6da4"/>
+<text x="631" y="230.0" font-size="24" font-weight="bold" fill="#2e6da4" text-anchor="middle">265</text>
+<text x="631" y="448" font-size="20" fill="#4a5a6a" text-anchor="middle">Jan-Aug</text>
+<text x="631" y="472" font-size="20" fill="#4a5a6a" text-anchor="middle">avg</text>
+<rect x="695" y="349.35849056603774" width="62" height="70.64150943396227" rx="5" fill="#2e6da4"/>
+<text x="726" y="339.35849056603774" font-size="24" font-weight="bold" fill="#2e6da4" text-anchor="middle">104</text>
+<text x="726" y="448" font-size="20" fill="#4a5a6a" text-anchor="middle">Sep</text>
+<rect x="790" y="407.77358490566036" width="62" height="12.226415094339622" rx="5" fill="#e67e22"/>
+<text x="821" y="397.77358490566036" font-size="24" font-weight="bold" fill="#e67e22" text-anchor="middle">18</text>
+<text x="821" y="448" font-size="20" fill="#4a5a6a" text-anchor="middle">Oct</text>
+<rect x="885" y="414" width="62" height="6" rx="5" fill="#c0392b"/>
+<text x="916" y="404" font-size="24" font-weight="bold" fill="#c0392b" text-anchor="middle">4</text>
+<text x="916" y="448" font-size="20" fill="#4a5a6a" text-anchor="middle">Nov</text>
+<rect x="980" y="405.7358490566038" width="62" height="14.264150943396226" rx="5" fill="#c0392b"/>
+<text x="1011" y="395.7358490566038" font-size="24" font-weight="bold" fill="#c0392b" text-anchor="middle">21</text>
+<text x="1011" y="448" font-size="20" fill="#4a5a6a" text-anchor="middle">Dec*</text>
+<text x="600" y="585" font-size="31" font-weight="bold" fill="#ffffff" text-anchor="middle">The commits stopped. Your VMs did not.</text>
+</svg>

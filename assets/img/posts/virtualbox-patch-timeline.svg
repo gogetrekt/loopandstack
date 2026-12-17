@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="24" y="44" font-size="27" font-weight="bold" fill="#14202e">Disclosed in November, patched in December</text>
+<text x="24" y="74" font-size="18" fill="#4a5a6a">VirtualBox flaws sat public for 28 days with no fix to download</text>
+<line x1="60" y1="210" x2="692" y2="210" stroke="#b9c6d4" stroke-width="4"/>
+<circle cx="108" cy="210" r="14" fill="#c0392b"/>
+<text x="108" y="160" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="middle">Nov 17</text>
+<text x="108" y="262" font-size="17" fill="#14202e" text-anchor="middle">Oracle discloses</text>
+<text x="108" y="286" font-size="17" fill="#14202e" text-anchor="middle">the flaws (8.6 worst)</text>
+<text x="108" y="310" font-size="17" fill="#4a5a6a" text-anchor="middle">7.2.22 still latest</text>
+<circle cx="310" cy="210" r="14" fill="#e67e22"/>
+<text x="310" y="160" font-size="20" font-weight="bold" fill="#e67e22" text-anchor="middle">Dec 4</text>
+<text x="310" y="262" font-size="17" fill="#14202e" text-anchor="middle">VirtualBox section</text>
+<text x="310" y="286" font-size="17" fill="#14202e" text-anchor="middle">gone from the</text>
+<text x="310" y="310" font-size="17" fill="#4a5a6a" text-anchor="middle">November advisory*</text>
+<circle cx="520" cy="210" r="14" fill="#1e8449"/>
+<text x="520" y="160" font-size="20" font-weight="bold" fill="#1e8449" text-anchor="middle">Dec 15</text>
+<text x="520" y="262" font-size="17" fill="#14202e" text-anchor="middle">VirtualBox 7.2.24</text>
+<text x="520" y="286" font-size="17" fill="#14202e" text-anchor="middle">ships the fix</text>
+<text x="520" y="310" font-size="17" fill="#4a5a6a" text-anchor="middle">28 days after disclosure</text>
+<circle cx="664" cy="210" r="14" fill="#2e6da4"/>
+<text x="664" y="160" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="middle">Jan 19</text>
+<text x="664" y="262" font-size="17" fill="#14202e" text-anchor="middle">Next Oracle</text>
+<text x="664" y="286" font-size="17" fill="#14202e" text-anchor="middle">security release</text>
+<text x="664" y="310" font-size="17" fill="#4a5a6a" text-anchor="middle">the real tell</text>
+<text x="24" y="392" font-size="17" fill="#4a5a6a">*Removal reported by two secondary sources; the live November page</text>
+<text x="24" y="416" font-size="17" fill="#4a5a6a">contains no VirtualBox mentions today.</text>
+</svg>

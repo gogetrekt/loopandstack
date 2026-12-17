@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="24" y="44" font-size="27" font-weight="bold" fill="#14202e">VirtualBox public commits, 2026</text>
+<text x="24" y="74" font-size="18" fill="#4a5a6a">Commits per month on the main branch (GitHub, counted Dec 16)</text>
+<rect x="40" y="138" width="46" height="312" rx="4" fill="#2e6da4"/>
+<text x="63.0" y="130" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">378</text>
+<text x="63.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Jan</text>
+<rect x="98" y="132" width="46" height="318" rx="4" fill="#2e6da4"/>
+<text x="121.0" y="124" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">385</text>
+<text x="121.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Feb</text>
+<rect x="156" y="157" width="46" height="293" rx="4" fill="#2e6da4"/>
+<text x="179.0" y="149" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">355</text>
+<text x="179.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Mar</text>
+<rect x="214" y="267" width="46" height="183" rx="4" fill="#2e6da4"/>
+<text x="237.0" y="259" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">222</text>
+<text x="237.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Apr</text>
+<rect x="272" y="353" width="46" height="97" rx="4" fill="#2e6da4"/>
+<text x="295.0" y="345" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">118</text>
+<text x="295.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">May</text>
+<rect x="330" y="221" width="46" height="229" rx="4" fill="#2e6da4"/>
+<text x="353.0" y="213" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">277</text>
+<text x="353.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Jun</text>
+<rect x="388" y="316" width="46" height="134" rx="4" fill="#2e6da4"/>
+<text x="411.0" y="308" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">163</text>
+<text x="411.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Jul</text>
+<rect x="446" y="270" width="46" height="180" rx="4" fill="#2e6da4"/>
+<text x="469.0" y="262" font-size="17" font-weight="bold" fill="#2e6da4" text-anchor="middle">218</text>
+<text x="469.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Aug</text>
+<rect x="504" y="364" width="46" height="86" rx="4" fill="#e67e22"/>
+<text x="527.0" y="356" font-size="17" font-weight="bold" fill="#e67e22" text-anchor="middle">104</text>
+<text x="527.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Sep</text>
+<rect x="562" y="435" width="46" height="15" rx="4" fill="#c0392b"/>
+<text x="585.0" y="427" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="middle">18</text>
+<text x="585.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Oct</text>
+<rect x="620" y="446" width="46" height="4" rx="4" fill="#c0392b"/>
+<text x="643.0" y="438" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="middle">4</text>
+<text x="643.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Nov</text>
+<rect x="678" y="433" width="46" height="17" rx="4" fill="#c0392b"/>
+<text x="701.0" y="425" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="middle">21</text>
+<text x="701.0" y="476" font-size="17" fill="#4a5a6a" text-anchor="middle">Dec*</text>
+<line x1="40" y1="232" x2="500" y2="232" stroke="#14202e" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="508" y="206" width="228" height="26" fill="#ffffff"/>
+<text x="512" y="225" font-size="17" font-weight="bold" fill="#14202e">Jan-Aug average: 265/mo</text>
+<text x="24" y="512" font-size="17" fill="#c0392b">Every commit since Oct 14 is one developer. *December through the 15th,</text>
+<text x="24" y="536" font-size="17" fill="#c0392b">when 14 security fixes shipped as VirtualBox 7.2.24.</text>
+</svg>
