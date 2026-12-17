@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="24" y="44" font-size="26" font-weight="bold" fill="#14202e">Check your EPP setting in 10 seconds</text>
+<text x="24" y="72" font-size="17" fill="#4a5a6a">The setting behind the MariaDB regression at 6.12</text>
+<rect x="24" y="92" width="712" height="315" rx="10" fill="#0d1622"/>
+<text x="48" y="132" font-size="19" font-family="Courier New, monospace" fill="#7fd08a">$ cd /sys/devices/system/cpu/cpu0/cpufreq</text>
+<text x="48" y="166" font-size="19" font-family="Courier New, monospace" fill="#7fd08a">$ cat scaling_driver</text>
+<text x="48" y="200" font-size="19" font-family="Courier New, monospace" fill="#dbe7f3">amd-pstate-epp</text>
+<text x="48" y="234" font-size="19" font-family="Courier New, monospace" fill="#7fd08a">$ cat energy_performance_preference</text>
+<text x="48" y="268" font-size="19" font-family="Courier New, monospace" fill="#e74c3c">power</text>
+<text x="48" y="302" font-size="19" font-family="Courier New, monospace" fill="#ffffff"></text>
+<text x="48" y="336" font-size="18" font-family="Courier New, monospace" fill="#e8b34b"># power = the slow default</text>
+<text x="48" y="370" font-size="18" font-family="Courier New, monospace" fill="#e8b34b"># balance_performance = full speed</text>
+<text x="24" y="440" font-size="17" fill="#4a5a6a">Example output. If yours says power, your database may be paying for it.</text>
+</svg>

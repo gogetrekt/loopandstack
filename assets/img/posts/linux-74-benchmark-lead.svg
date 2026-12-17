@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#0b1220"/>
+<rect x="70" y="60" width="1060" height="470" rx="14" fill="#0d1622" stroke="#2c4a6b" stroke-width="3"/>
+<rect x="70" y="60" width="1060" height="54" rx="14" fill="#16263c"/>
+<circle cx="105" cy="87" r="11" fill="#e74c3c"/>
+<circle cx="141" cy="87" r="11" fill="#f2c14e"/>
+<circle cx="177" cy="87" r="11" fill="#27ae60"/>
+<text x="600" y="97" font-size="24" fill="#9fb8cf" text-anchor="middle">benchmark — Threadripper PRO 5965WX</text>
+<text x="110" y="175" font-size="30" font-family="Courier New, monospace" fill="#7fd08a">$ phoronix-test-suite benchmark kernels</text>
+<text x="110" y="225" font-size="30" font-family="Courier New, monospace" fill="#9fb8cf">8 kernels tested: 5.10 to 7.4-git</text>
+<text x="110" y="275" font-size="30" font-family="Courier New, monospace" fill="#9fb8cf">geo mean, all tests that ran everywhere</text>
+<text x="110" y="325" font-size="30" font-family="Courier New, monospace" fill="#ffffff"></text>
+<text x="110" y="375" font-size="34" font-weight="bold" font-family="Courier New, monospace" fill="#f2c14e">7.4 vs 5.10:  +24% overall</text>
+<text x="110" y="425" font-size="30" font-family="Courier New, monospace" fill="#e8b34b">6.18 to 7.3/7.4:  only +3%</text>
+<text x="110" y="475" font-size="30" font-family="Courier New, monospace" fill="#9fb8cf">CPU power: 83% of the 5.15 level</text>
+<text x="600" y="585" font-size="31" font-weight="bold" fill="#ffffff" text-anchor="middle">Eight kernels. One workstation. 24% apart.</text>
+</svg>

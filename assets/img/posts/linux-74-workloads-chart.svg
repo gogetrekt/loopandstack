@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="545" viewBox="0 0 760 545" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="545" fill="#ffffff"/>
+<text x="24" y="44" font-size="27" font-weight="bold" fill="#14202e">Linux 7.4 vs 5.10, workload by workload</text>
+<text x="24" y="74" font-size="18" fill="#4a5a6a">Phoronix, one Threadripper PRO 5965WX, Dec 15 2026</text>
+<text x="24" y="128" font-size="19" font-weight="bold" fill="#14202e">ClickHouse performance</text>
+<text x="736" y="128" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">+42%</text>
+<rect x="380" y="136" width="302" height="22" rx="4" fill="#2e6da4"/>
+<text x="672" y="153" font-size="17" fill="#ffffff" text-anchor="end">gain came mostly at 5.15</text>
+<text x="24" y="196" font-size="19" font-weight="bold" fill="#14202e">PostgreSQL throughput</text>
+<text x="736" y="196" font-size="20" font-weight="bold" fill="#2e6da4" text-anchor="end">+30%</text>
+<rect x="380" y="204" width="216" height="22" rx="4" fill="#2e6da4"/>
+<text x="24" y="264" font-size="19" font-weight="bold" fill="#14202e">Overall geo mean</text>
+<text x="736" y="264" font-size="20" font-weight="bold" fill="#1e8449" text-anchor="end">+24%</text>
+<rect x="380" y="272" width="173" height="22" rx="4" fill="#1e8449"/>
+<text x="563" y="289" font-size="17" fill="#1e8449" text-anchor="start">all tests, 8 kernels</text>
+<text x="24" y="332" font-size="19" font-weight="bold" fill="#14202e">PostgreSQL latency</text>
+<text x="736" y="332" font-size="20" font-weight="bold" fill="#1e8449" text-anchor="end">24% lower</text>
+<rect x="207" y="340" width="173" height="22" rx="4" fill="#1e8449"/>
+<text x="197" y="357" font-size="17" fill="#1e8449" text-anchor="end">76% of the 5.10 value</text>
+<text x="24" y="400" font-size="19" font-weight="bold" fill="#14202e">CPU power draw</text>
+<text x="736" y="400" font-size="20" font-weight="bold" fill="#7d6608" text-anchor="end">17% lower</text>
+<rect x="258" y="408" width="122" height="22" rx="4" fill="#7d6608"/>
+<text x="248" y="425" font-size="17" fill="#7d6608" text-anchor="end">vs 5.15, not 5.10</text>
+<text x="24" y="468" font-size="19" font-weight="bold" fill="#14202e">6.18 to 7.3/7.4 geo mean</text>
+<text x="736" y="468" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="end">+3%</text>
+<rect x="380" y="476" width="22" height="22" rx="4" fill="#c0392b"/>
+<text x="412" y="493" font-size="17" fill="#c0392b" text-anchor="start">the recent step is small</text>
+<line x1="380" y1="100" x2="380" y2="498" stroke="#b9c6d2" stroke-width="2"/>
+<text x="380" y="524" font-size="17" fill="#4a5a6a" text-anchor="middle">5.10 baseline</text>
+</svg>
