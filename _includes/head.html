@@ -296,6 +296,8 @@
     .post-content pre { border-radius: .8rem; font-size: .86rem; }
     .post-content code { border-radius: .35rem; }
     .table-wrapper > table { font-size: .93rem; }
+    /* theme sets nowrap on cells, which forces sideways scrolling; let text wrap instead */
+    .table-wrapper > table thead th, .table-wrapper > table tbody tr td { white-space: normal; padding: .4rem .55rem; }
     /* tap targets */
     .pagination .page-link { min-height: 44px; min-width: 44px; display: flex; align-items: center; justify-content: center; }
     .post-tag { min-height: 34px; display: inline-flex; align-items: center; }
@@ -314,6 +316,8 @@
       .post-content h3 { font-size: 1.16rem; }
       .post-content img { border-radius: .7rem; }
       .post-content pre { font-size: .8rem; border-radius: .6rem; }
+      .table-wrapper > table { font-size: .84rem; }
+      .table-wrapper > table thead th, .table-wrapper > table tbody tr td { padding: .35rem .4rem; }
       header .post-desc { font-size: .98rem; }
       #toc-bar { font-size: .9rem; }
       .post-tail-wrapper { font-size: .92rem; }
