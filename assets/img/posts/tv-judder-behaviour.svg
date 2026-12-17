@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="24" y="46" font-size="27" font-weight="bold" fill="#14202e">One TV, three behaviours</text>
+<text x="24" y="76" font-size="18" fill="#4a5a6a">LG G6 judder correction, firmware before 43.22.38</text>
+<rect x="24" y="110" width="712" height="140" rx="10" fill="#f4f7fa" stroke="#d5dee7"/>
+<rect x="44" y="135" width="160" height="90" rx="6" fill="#05080d"/>
+<rect x="104" y="155" width="40" height="50" fill="#ffffff"/>
+<text x="228" y="158" font-size="21" font-weight="bold" fill="#14202e">RTINGS test pattern</text>
+<text x="228" y="186" font-size="17" fill="#4a5a6a">White square on black background</text>
+<text x="228" y="216" font-size="18" fill="#1e8449">Motion looks smooth</text>
+<text x="716" y="158" font-size="20" font-weight="bold" fill="#1e8449" text-anchor="end">Correction ON</text>
+<rect x="24" y="270" width="712" height="140" rx="10" fill="#f4f7fa" stroke="#d5dee7"/>
+<rect x="44" y="295" width="160" height="90" rx="6" fill="#3a3a3a"/>
+<rect x="104" y="315" width="40" height="50" fill="#ffffff"/>
+<text x="228" y="318" font-size="21" font-weight="bold" fill="#14202e">Same pattern, dark gray</text>
+<text x="228" y="346" font-size="17" fill="#4a5a6a">Background swapped, nothing else changed</text>
+<text x="228" y="376" font-size="18" fill="#c0392b">The fix keys on the pattern</text>
+<text x="716" y="318" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="end">Improvement gone</text>
+<rect x="24" y="430" width="712" height="140" rx="10" fill="#f4f7fa" stroke="#d5dee7"/>
+<rect x="44" y="455" width="160" height="90" rx="6" fill="#26405c"/>
+<rect x="104" y="475" width="40" height="50" fill="#f2c14e"/>
+<text x="228" y="478" font-size="21" font-weight="bold" fill="#14202e">Real 25fps content</text>
+<text x="228" y="506" font-size="17" fill="#4a5a6a">UK/EU broadcast and film frame rate</text>
+<text x="228" y="536" font-size="18" fill="#c0392b">Stutter stays in your living room</text>
+<text x="716" y="478" font-size="20" font-weight="bold" fill="#c0392b" text-anchor="end">Correction OFF</text>
+<text x="24" y="600" font-size="17" fill="#1e8449">Update: firmware 43.22.38 (Dec 1) appears to fix real judder; RTINGS retest pending.</text>
+<text x="24" y="624" font-size="17" fill="#4a5a6a">Samsung is the counterexample: its fix held up on real 25fps content too.</text>
+</svg>
