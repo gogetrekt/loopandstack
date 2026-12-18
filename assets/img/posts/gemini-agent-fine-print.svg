@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="788" viewBox="0 0 760 788" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="788" fill="#ffffff"/>
+<text x="24" y="44" font-size="26" font-weight="bold" fill="#14202e">Free, with fine print</text>
+<text x="24" y="74" font-size="18" fill="#4a5a6a">What the Gemini agent headline leaves out</text>
+<text x="24" y="118" font-size="18" font-weight="bold" fill="#14202e">Where the Agent tab works</text>
+<text x="24" y="148" font-size="20" font-weight="bold" fill="#1a56db">US, Canada, Australia, South Korea</text>
+<text x="24" y="174" font-size="17" fill="#4a5a6a">English US/CA/AU, French Canada, Korean South Korea</text>
+<rect x="24" y="202" width="712" height="3" fill="#d5dee7"/>
+<text x="24" y="218" font-size="18" font-weight="bold" fill="#14202e">Who can use it</text>
+<text x="24" y="248" font-size="20" font-weight="bold" fill="#1a56db">18+, personal Google Account</text>
+<text x="24" y="274" font-size="17" fill="#4a5a6a">Work, school and supervised accounts are out</text>
+<rect x="24" y="302" width="712" height="3" fill="#d5dee7"/>
+<text x="24" y="318" font-size="18" font-weight="bold" fill="#14202e">Switches that must be on</text>
+<text x="24" y="348" font-size="20" font-weight="bold" fill="#1a56db">History + Tasks + Workspace</text>
+<text x="24" y="374" font-size="17" fill="#4a5a6a">Workspace connects through Personal Intelligence</text>
+<rect x="24" y="402" width="712" height="3" fill="#d5dee7"/>
+<text x="24" y="418" font-size="18" font-weight="bold" fill="#14202e">How much free gets you</text>
+<text x="24" y="448" font-size="20" font-weight="bold" fill="#1a56db">15 tasks at once, compute-based</text>
+<text x="24" y="474" font-size="17" fill="#4a5a6a">5-hour refresh to a weekly cap; free amount unpublished</text>
+<rect x="24" y="502" width="712" height="3" fill="#d5dee7"/>
+<text x="24" y="518" font-size="18" font-weight="bold" fill="#14202e">Google Pay checkout</text>
+<text x="24" y="548" font-size="20" font-weight="bold" fill="#1a56db">US only</text>
+<text x="24" y="574" font-size="17" fill="#4a5a6a">Every Google source agrees on this one</text>
+<rect x="24" y="602" width="712" height="3" fill="#d5dee7"/>
+<text x="24" y="618" font-size="18" font-weight="bold" fill="#14202e">Calling businesses</text>
+<text x="24" y="648" font-size="20" font-weight="bold" fill="#1a56db">Google disagrees with itself</text>
+<text x="24" y="674" font-size="17" fill="#4a5a6a">Blog US/CA/AU/NZ, FAQ US/CA/AU, release notes US</text>
+<rect x="24" y="720" width="712" height="52" rx="10" fill="#eef3fb"/>
+<text x="40" y="752" font-size="18" font-weight="bold" fill="#14202e">Indonesia: no Agent tab yet. Tasks and new Live, yes.</text>
+</svg>
