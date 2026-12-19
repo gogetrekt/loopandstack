@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" font-family="Arial, Helvetica, sans-serif">
+  <rect width="760" height="560" fill="#ffffff"/>
+  <text x="380" y="44" font-size="26" font-weight="bold" text-anchor="middle" fill="#1a1a2e">Apps Lab: what you get, what you don't</text>
+  <text x="380" y="72" font-size="17" text-anchor="middle" fill="#555555">Googlebook Labs early preview, December 2026</text>
+
+  <rect x="24" y="92" width="348" height="444" rx="12" fill="#eaf6ec" stroke="#2e7d32" stroke-width="2"/>
+  <rect x="388" y="92" width="348" height="444" rx="12" fill="#fdecea" stroke="#b3261e" stroke-width="2"/>
+
+  <text x="48" y="130" font-size="20" font-weight="bold" fill="#2e7d32">What Apps Lab gives you</text>
+  <text x="412" y="130" font-size="20" font-weight="bold" fill="#b3261e">Hard limits</text>
+
+  <g font-size="17" fill="#222222">
+    <text x="48" y="168" font-weight="bold" font-size="20">116 apps</text>
+    <text x="48" y="192">counted by Android Authority</text>
+    <text x="48" y="214">at launch; Google says over 100</text>
+
+    <text x="48" y="252">Install with no terminal:</text>
+    <text x="48" y="274">Debian 13 is set up for you</text>
+
+    <text x="48" y="312">Hardware GPU acceleration</text>
+
+    <text x="48" y="350">Native resizable windows,</text>
+    <text x="48" y="372">Files and clipboard built in</text>
+
+    <text x="48" y="410">Webcam to 1080p, audio,</text>
+    <text x="48" y="432">screen share and printing</text>
+
+    <text x="48" y="470">No sign-up to try it</text>
+  </g>
+
+  <g font-size="17" fill="#222222">
+    <text x="412" y="168">No CPU translation: the app</text>
+    <text x="412" y="190">must match your architecture</text>
+    <text x="412" y="212">(x86_64 Intel / ARM64 Snapdragon)</text>
+
+    <text x="412" y="252">No Docker, no KVM:</text>
+    <text x="412" y="274">it is not a full VM kernel</text>
+
+    <text x="412" y="312">Toggle off wipes your Linux</text>
+    <text x="412" y="334">apps and local files</text>
+
+    <text x="412" y="372">Managed and supervised</text>
+    <text x="412" y="394">accounts are excluded</text>
+
+    <text x="412" y="432">Early preview: Google says</text>
+    <text x="412" y="454">do not rely on it for</text>
+    <text x="412" y="476">critical work</text>
+  </g>
+</svg>
