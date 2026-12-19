@@ -80,12 +80,12 @@ flowchart TD
     A[Where is your Pixel now?] --> B[On Android 18 Beta 1]
     A --> C[On stable Android]
     A --> D[Want out of the beta]
-    B --> E[Install Beta 2. It fixes the crashes and keeps your data]
-    C --> F{Spare phone or only phone?}
+    B --> E[Install Beta 2<br/>Fixes the crashes]
+    C --> F{Spare phone<br/>or only phone?}
     F -->|Spare| G[Enroll and install Beta 2]
     F -->|Only phone| H[Wait for stable in Q2 2027]
-    D --> I[Back up, reboot once, then accept the downgrade OTA]
-    I --> J[Expect a full wipe. Or wait for the no-wipe window at stable]
+    D --> I[Back up, reboot once<br/>Then accept downgrade OTA]
+    I --> J[Expect a full wipe<br/>Or wait for stable window]
 ```
 
 My call, plainly: Beta 2 earns its place on a Pixel that is already in the program. The launcher and lock screen crashes were deal-breakers, and Google fixed them within two weeks, which is exactly the cadence you want from a beta. If you are on stable with one phone and a banking app you depend on, nothing here changes my advice. Wait. Betas reward the curious and punish the unprepared, and a fixed crash list does not make pre-release software stable.
