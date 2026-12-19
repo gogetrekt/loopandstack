@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="660" viewBox="0 0 760 660" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="660" fill="#ffffff"/>
+<text x="24" y="44" font-size="26" font-weight="bold" fill="#14202e">Two Copilots, two sets of requirements</text>
+<text x="24" y="74" font-size="18" fill="#4a5a6a">Built-in assistant vs the separate extension</text>
+
+<rect x="24" y="96" width="712" height="222" rx="12" fill="#eef3fb"/>
+<text x="44" y="132" font-size="19" font-weight="bold" fill="#14202e">BUILT-IN · Xcode coding assistant</text>
+<rect x="574" y="108" width="142" height="34" rx="17" fill="#1a56db"/>
+<text x="645" y="131" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">GA · Dec 16</text>
+<text x="44" y="176" font-size="20" font-weight="bold" fill="#1a56db">Xcode 27.3</text>
+<text x="44" y="202" font-size="17" fill="#4a5a6a">Stable release, no beta Xcode needed</text>
+<text x="400" y="176" font-size="20" font-weight="bold" fill="#1a56db">macOS Tahoe 26.6+</text>
+<text x="400" y="202" font-size="17" fill="#4a5a6a">Turn on in Settings, then Intelligence</text>
+<text x="44" y="250" font-size="20" font-weight="bold" fill="#1a56db">All Copilot plans</text>
+<text x="44" y="276" font-size="17" fill="#4a5a6a">Free plan included, per GitHub</text>
+<text x="400" y="250" font-size="20" font-weight="bold" fill="#1a56db">Agentic coding</text>
+<text x="400" y="276" font-size="17" fill="#4a5a6a">Write code, explore, edit across files</text>
+
+<rect x="24" y="338" width="712" height="222" rx="12" fill="#f4f6f8"/>
+<text x="44" y="374" font-size="19" font-weight="bold" fill="#14202e">EXTENSION · Copilot for Xcode</text>
+<rect x="540" y="350" width="176" height="34" rx="17" fill="#4a5a6a"/>
+<text x="628" y="373" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">Still available</text>
+<text x="44" y="418" font-size="20" font-weight="bold" fill="#14202e">Xcode 14+</text>
+<text x="44" y="444" font-size="17" fill="#4a5a6a">Works on much older Xcode versions</text>
+<text x="400" y="418" font-size="20" font-weight="bold" fill="#14202e">macOS 13+</text>
+<text x="400" y="444" font-size="17" fill="#4a5a6a">Separate install, outside the assistant</text>
+<text x="44" y="492" font-size="20" font-weight="bold" fill="#14202e">Longer documented list</text>
+<text x="44" y="518" font-size="17" fill="#4a5a6a">Inline completions, chat, agent mode</text>
+<text x="400" y="492" font-size="20" font-weight="bold" fill="#14202e">Plus code review</text>
+<text x="400" y="518" font-size="17" fill="#4a5a6a">Next edit suggestions, MCP registry</text>
+
+<rect x="24" y="580" width="712" height="56" rx="10" fill="#fdf3e3"/>
+<text x="44" y="615" font-size="18" font-weight="bold" fill="#14202e">Feature parity between the two: not announced.</text>
+</svg>
