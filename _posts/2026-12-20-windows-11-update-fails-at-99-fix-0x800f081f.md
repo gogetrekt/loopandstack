@@ -2,7 +2,12 @@
 title: "Windows 11 Update Fails at 99%? Fix 0x800f081f"
 date: 2026-12-20 07:51:01 +0700
 categories: [Software]
-tags: [windows-11, windows-update, kb5135566, 0x800f081f, microsoft]
+tags:
+  - windows-11
+  - windows-update
+  - kb5135566
+  - "0x800f081f"
+  - microsoft
 description: "KB5135566 downloads fine, then fails with error 0x800f081f, sometimes at 99%. Microsoft's fix is an automatic repair first, then Reinstall now. Here is the order that works."
 author: daniel
 image:
