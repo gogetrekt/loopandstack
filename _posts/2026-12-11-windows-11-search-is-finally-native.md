@@ -17,7 +17,7 @@ faq:
   - q: "Does the new Search work from the Start menu?"
     a: "Not yet. Searching from the Start menu still shows the old experience. The new panel appears from the taskbar search box or by pressing Windows key plus S. Microsoft says Start menu support is coming in 2027."
   - q: "Did the December update break Bluetooth calling?"
-    a: "Yes, for some PCs. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, and shipped an out-of-band fix, KB5143579, on December 10. Install that update, or check for updates again, if your headset calls stopped working."
+    a: "Yes, for some PCs. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, and resolved it with KB5143899 on December 11. Install that update, or check for updates again, if your headset calls stopped working."
 ---
 
 Every time I pressed Windows key plus S, my PC quietly opened a web browser. Not Edge the app, but a slice of Edge running inside the search box, loading a page full of web suggestions and store promotions before it got around to showing me the app I had already typed the name of. That was Windows Search for years: a browser in a taskbar costume.
@@ -59,7 +59,7 @@ Then wait. Installing the update does not guarantee the new Search shows up at o
 
 Two caveats before you install. First, the same update fixes the boot loop that stopped some PCs from starting after recent updates, the one caused by the old PxHlpa64.sys disc-burning driver. If your machine was hit by that, this update is the repair. I wrote up [the manual fix earlier this month](/posts/windows-update-broke-your-boot-fix-it-in-minutes/), and it is worth reading if you are still stuck on a machine that will not boot.
 
-Second, the update broke something on its way in. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, so a paired phone or headset connects but calls do not go through. An out-of-band fix, KB5143579, shipped on December 10 and takes 26H2 to build 26300.10251. If your calls stopped working after the December update, check for updates again and install it. A Phone Link app update is also planned to restore the same feature. I am not going to pretend a mandatory security update breaking phone calls is fine. It is the usual Microsoft tax, and this time the fix arrived in two days instead of two months, which counts as progress around here.
+Second, the update broke something on its way in. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, so a paired phone or headset connects but calls do not go through. An out-of-band fix, KB5143899, shipped on December 11 and takes 26H2 to build 26300.10253. If your calls stopped working after the December update, check for updates again and install it. I am not going to pretend a mandatory security update breaking phone calls is fine. It is the usual Microsoft tax, and this time the fix arrived in two days instead of two months, which counts as progress around here.
 
 The same update also rebuilds the Run dialog in the same native framework, though that stays optional, and search inside This PC now runs through the Windows search index instead of its own slower path. Microsoft is skipping its usual late-December preview update, so this is the last Windows 11 release of 2026, and the next changes arrive in January.
 
@@ -77,4 +77,4 @@ Open Settings, then Privacy and security, then Search. Expand Show suggested sea
 Not yet. Searching from the Start menu still shows the old experience. The new panel appears from the taskbar search box or by pressing Windows key plus S. Microsoft says Start menu support is coming in 2027.
 
 **Did the December update break Bluetooth calling?**
-Yes, for some PCs. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, and shipped an out-of-band fix, KB5143579, on December 10. Install that update, or check for updates again, if your headset calls stopped working.
+Yes, for some PCs. Microsoft confirmed on December 9 that KB5135566 can break Bluetooth hands-free calling, and resolved it with KB5143899 on December 11. Install that update, or check for updates again, if your headset calls stopped working.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="Timeline of the KB5135566 install failure: shipped December 8, issue opened December 11, mitigated December 16, last updated December 18, permanent fix still pending">
+<rect width="760" height="560" fill="#f4f6f8"/>
+<text x="36" y="52" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1a1a1a">KB5135566 failure timeline</text>
+<text x="36" y="80" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#444444">Microsoft release health status, checked December 20, 2026</text>
+<line x1="64" y1="116" x2="64" y2="500" stroke="#0071d6" stroke-width="4"/>
+<circle cx="64" cy="130" r="10" fill="#0071d6"/>
+<text x="96" y="126" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a1a">Dec 8</text>
+<text x="96" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">KB5135566 ships (builds ending .10248)</text>
+<circle cx="64" cy="216" r="10" fill="#0071d6"/>
+<text x="96" y="212" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a1a">Dec 11, 17:35 PT</text>
+<text x="96" y="236" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">Microsoft opens the 0x800f081f known issue</text>
+<circle cx="64" cy="302" r="10" fill="#0a7d42"/>
+<text x="96" y="298" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a1a">Dec 16, 21:44 PT</text>
+<text x="96" y="322" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">Status: Mitigated. Automatic repair starts</text>
+<text x="96" y="344" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">through Windows Update</text>
+<circle cx="64" cy="398" r="10" fill="#0071d6"/>
+<text x="96" y="394" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a1a">Dec 18, 15:24 PT</text>
+<text x="96" y="418" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">Last release health update. Still Mitigated,</text>
+<text x="96" y="440" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">not Resolved</text>
+<circle cx="64" cy="492" r="10" fill="#b45309"/>
+<text x="96" y="488" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1a1a1a">Future update, no date</text>
+<text x="96" y="512" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#333333">Fix for the trigger itself is still promised</text>
+</svg>
