@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="Timeline: enforcement began 30 September 2026 in Brazil, Indonesia, Singapore and Thailand; new Galaxy Store warnings spotted December 2026 but not live; global rollout begins January 2027. Installed apps keep working but lose Galaxy Store updates and cannot be downloaded again after uninstalling.">
+<rect width="760" height="560" fill="#fafaf7"/>
+<text x="28" y="46" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#1a1a1a" font-weight="bold">Unverified Galaxy apps: the timeline</text>
+<text x="28" y="74" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#5a5a5a">Google developer verification, enforced through the Galaxy Store</text>
+<line x1="48" y1="110" x2="48" y2="430" stroke="#d8d8d0" stroke-width="3"/>
+<circle cx="48" cy="132" r="10" fill="#c0392b"/>
+<text x="78" y="140" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#c0392b" font-weight="bold">30 Sep 2026</text>
+<text x="78" y="170" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a" font-weight="bold">Enforcement starts</text>
+<text x="78" y="198" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">Brazil, Indonesia, Singapore, Thailand.</text>
+<text x="78" y="222" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">Galaxy Store is 1 of 7 stores involved.</text>
+<circle cx="48" cy="250" r="10" fill="#d4820a"/>
+<text x="78" y="258" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#d4820a" font-weight="bold">Dec 2026</text>
+<text x="78" y="288" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a" font-weight="bold">New warnings spotted</text>
+<text x="78" y="316" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">Galaxy Store 4.6.14.5 (Korean S26 Ultra build)</text>
+<text x="78" y="340" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">adds install / update messages. Not live yet.</text>
+<circle cx="48" cy="368" r="10" fill="#1d4ed8"/>
+<text x="78" y="376" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1d4ed8" font-weight="bold">Jan 2027</text>
+<text x="78" y="406" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a" font-weight="bold">Global rollout begins</text>
+<text x="78" y="434" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">Wider enforcement rolls out over</text>
+<text x="78" y="458" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">several months. Developers told to verify by end of 2026.</text>
+<rect x="28" y="466" width="704" height="66" rx="12" fill="#eaf5ec"/>
+<text x="48" y="494" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1e7a34" font-weight="bold">Already installed? It keeps working.</text>
+<text x="48" y="519" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#222">But: no Galaxy Store updates, and no re-download after uninstall.</text>
+</svg>
