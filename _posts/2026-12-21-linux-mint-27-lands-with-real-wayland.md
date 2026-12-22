@@ -11,7 +11,7 @@ tags:
 description: "Linux Mint 27 makes Cinnamon's Wayland session fully supported, but X11 stays the default. Here is what changes, what to try first, and who should wait."
 author: jonas
 image:
-  path: /assets/img/posts/linux-mint-27-lead.svg
+  path: /assets/img/posts/linux-mint-27-lead-v2.svg
   alt: "The Linux Mint 27 Cinnamon desktop with the app menu open over the dark Mint wallpaper (Screenshot: OMG! Ubuntu)"
 og_image: /assets/og/linux-mint-27-lands-with-real-wayland.png
 faq:
@@ -57,7 +57,7 @@ Wayland gets the headline, but Nemo, the file manager, got the changes I would m
 
 My favorite fix is the dullest one. When you copy files to a USB drive, Nemo now counts cached data honestly, so the progress bar reaching 100% means the data is on the drive, not still draining out of cache. Anyone who has yanked a stick at "100%" and corrupted a file knows why that matters. A clearer safe-to-unplug indicator in the sidebar backs it up.
 
-![Nemo file manager in Linux Mint 27 with the new preview pane open, showing a photo of a horse and the camera metadata for the selected file](/assets/img/posts/linux-mint-27-nemo.svg)
+![Nemo file manager in Linux Mint 27 with the new preview pane open, showing a photo of a horse and the camera metadata for the selected file](/assets/img/posts/linux-mint-27-nemo-v2.svg)
 *Nemo's F7 preview pane, with the camera details for the selected photo. The transfer progress fix underneath is the change you will thank later. (Screenshot: Linux Mint)*
 
 Around the edges: each monitor can carry its own wallpaper, notifications can be toggled per app, WPA3 and OWE Wi-Fi networks are supported, ambient light sensors work, and Fcitx5 joins IBus for input methods, with a new keyboard layout viewer to preview arrangements. The new screenshot tool captures single monitors or all of them and crops before saving, though OMG! Ubuntu's hands-on found the results screen clunky, with a "Take screenshot" button sitting where your cursor expects "Save" to be. First-release software. It will get better, and the old habits die hard in the meantime.
@@ -66,7 +66,7 @@ Around the edges: each monitor can carry its own wallpaper, notifications can be
 
 Mint 27 ships a batch of new XApp utilities, and the pattern is clear: Mint is replacing aging GNOME leftovers with tools it controls. Velocitty is the new terminal, with a tab overview, color palettes, and tabs that change color for superuser and remote sessions, red for root, blue for SSH. Superlight replaces GNOME System Monitor and goes well past it, graphing CPU, GPU, memory, network, disk I/O, temperatures, and fan speeds, with dedicated views for how much space your Steam games and Flatpaks eat.
 
-![Superlight system monitor in Linux Mint 27 showing usage graphs, temperatures, and fan speeds](/assets/img/posts/linux-mint-27-superlight.svg)
+![Superlight system monitor in Linux Mint 27 showing usage graphs, temperatures, and fan speeds](/assets/img/posts/linux-mint-27-superlight-v2.svg)
 *Superlight graphs temperatures and fan speeds alongside the usual CPU and memory lines. The Steam and Flatpak storage views are the ones I did not know I needed. (Screenshot: Linux Mint)*
 
 The rest of the set: Unfold, a lightweight archive manager built on 7-Zip with RAR and password-protected archive support, though it lacks drag and drop for now. Xepub, an EPUB reader that appears as "Book Reader," with dictionary, Wikipedia, and translation lookups plus highlights and notes. Clockenstein, a calendar that handles local, Google, and CalDAV calendars like Nextcloud, keeps syncing in the background through its own daemon, and honestly reports when a remote calendar is unreachable instead of failing silently. There is also Xenity, which restores the exact look and syntax of the old Zenity 3.44 for scripts that depend on it.
