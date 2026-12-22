@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='1020' viewBox='0 0 760 1020'>
+<rect width='760' height='1020' fill='#ffffff'/>
+<text x='380' y='52' text-anchor='middle' font-size='27' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>HandBrake 1.12 Finally</text>
+<text x='380' y='86' text-anchor='middle' font-size='27' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>Uses Your AMD GPU</text>
+<text x='380' y='126' text-anchor='middle' font-size='18' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Released 20 Dec 2026, first since June 2026</text>
+<text x='40' y='176' text-anchor='start' font-size='21' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>GPU support by vendor</text>
+<rect x='40' y='192' width='680' height='116' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='192' width='14' height='116' rx='7' fill='#b91c1c'/>
+<text x='78' y='236' text-anchor='start' font-size='22' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>AMD</text>
+<text x='78' y='270' text-anchor='start' font-size='20' font-weight='bold' fill='#b91c1c' font-family='DejaVu Sans, Arial, sans-serif'>VCN hardware decoding</text>
+<text x='696' y='236' text-anchor='end' font-size='17' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Experimental in 1.12</text>
+<rect x='40' y='324' width='680' height='116' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='324' width='14' height='116' rx='7' fill='#15803d'/>
+<text x='78' y='368' text-anchor='start' font-size='22' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>NVIDIA</text>
+<text x='78' y='402' text-anchor='start' font-size='20' font-weight='bold' fill='#15803d' font-family='DejaVu Sans, Arial, sans-serif'>NVENC 10-bit H.264</text>
+<text x='696' y='368' text-anchor='end' font-size='17' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>For Blackwell cards</text>
+<rect x='40' y='456' width='680' height='116' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='456' width='14' height='116' rx='7' fill='#1d4ed8'/>
+<text x='78' y='500' text-anchor='start' font-size='22' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>Intel</text>
+<text x='78' y='534' text-anchor='start' font-size='20' font-weight='bold' fill='#1d4ed8' font-family='DejaVu Sans, Arial, sans-serif'>QSV VP9 encode</text>
+<text x='696' y='500' text-anchor='end' font-size='17' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Plus VP9 QSV 1080p30 preset</text>
+<text x='40' y='612' text-anchor='start' font-size='21' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>Also new in 1.12</text>
+<rect x='40' y='628' width='680' height='104' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<text x='64' y='694' text-anchor='start' font-size='30' font-weight='bold' fill='#1d4ed8' font-family='DejaVu Sans, Arial, sans-serif'>11</text>
+<text x='190' y='670' text-anchor='start' font-size='20' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>new audio filters</text>
+<text x='190' y='698' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Dialogue Enhance, Loudness,</text>
+<text x='190' y='722' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Compressor, Limiter, Declick</text>
+<rect x='40' y='746' width='680' height='104' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<text x='64' y='812' text-anchor='start' font-size='30' font-weight='bold' fill='#1d4ed8' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
+<text x='190' y='788' text-anchor='start' font-size='20' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>new video filters</text>
+<text x='190' y='816' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>BM3D denoise and Deband</text>
+<rect x='40' y='864' width='680' height='104' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<text x='64' y='930' text-anchor='start' font-size='30' font-weight='bold' fill='#1d4ed8' font-family='DejaVu Sans, Arial, sans-serif'>9.1</text>
+<text x='190' y='906' text-anchor='start' font-size='20' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>FFmpeg core</text>
+<text x='190' y='934' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Updated engine under the hood</text>
+<text x='380' y='992' text-anchor='middle' font-size='17' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>AV1 NVENC 2160p4K preset also added</text>
+</svg>
