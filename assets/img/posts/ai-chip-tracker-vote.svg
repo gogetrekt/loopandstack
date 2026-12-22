@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-label="House vote on S.6088: 331 yes, 0 no, 101 not voting"><rect width="760" height="500" fill="#101418"/>
+<text x="36" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="bold" fill="#fff">The House vote was not close</text>
+<text x="36" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#aeb8c2">S.6088, roll call 382, 21 Dec 2026, suspension of the rules</text>
+<text x="36" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#dfe6ee">Yes</text>
+<rect x="36" y="152" width="560" height="44" rx="6" fill="#3fb96f"/>
+<text x="612" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#fff">331</text>
+<text x="36" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#dfe6ee">No</text>
+<rect x="36" y="248" width="4" height="44" rx="2" fill="#e05a4e"/>
+<text x="56" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#fff">0</text>
+<text x="36" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#dfe6ee">Not voting</text>
+<rect x="36" y="344" width="171" height="44" rx="6" fill="#5b6672"/>
+<text x="223" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#fff">101</text>
+<text x="36" y="436" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#aeb8c2">166 Republicans and 165 Democrats voted yes.</text>
+<text x="36" y="464" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#aeb8c2">Two-thirds was needed. Nobody voted no.</text></svg>

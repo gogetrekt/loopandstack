@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='1060' viewBox='0 0 760 1060'>
+<rect width='760' height='1060' fill='#ffffff'/>
+<text x='380' y='52' text-anchor='middle' font-size='27' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>Congress Wants a Tracker</text>
+<text x='380' y='86' text-anchor='middle' font-size='27' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>in Every AI Chip</text>
+<text x='380' y='126' text-anchor='middle' font-size='18' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>S.6088 Export Controls Modernization Act</text>
+<rect x='40' y='152' width='680' height='240' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<text x='64' y='192' text-anchor='start' font-size='20' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>AI Overwatch Act: TPP thresholds</text>
+<text x='64' y='220' text-anchor='start' font-size='17' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Total Processing Performance per chip</text>
+<text x='64' y='266' text-anchor='start' font-size='18' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>License needed</text>
+<text x='696' y='266' text-anchor='end' font-size='20' font-weight='bold' fill='#b45309' font-family='DejaVu Sans, Arial, sans-serif'>TPP 4,800</text>
+<rect x='64' y='274' width='560' height='20' rx='6' fill='#e2e8f0'/>
+<rect x='64' y='274' width='128' height='20' rx='6' fill='#b45309'/>
+<text x='64' y='332' text-anchor='start' font-size='18' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>Restricted</text>
+<text x='696' y='332' text-anchor='end' font-size='20' font-weight='bold' fill='#b91c1c' font-family='DejaVu Sans, Arial, sans-serif'>TPP 21,000</text>
+<rect x='64' y='340' width='560' height='20' rx='6' fill='#e2e8f0'/>
+<rect x='64' y='340' width='560' height='20' rx='6' fill='#b91c1c'/>
+<rect x='40' y='414' width='680' height='92' rx='14' fill='#fef3c7' stroke='#f59e0b' stroke-width='2'/>
+<text x='64' y='454' text-anchor='start' font-size='20' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>China + Macau cap</text>
+<text x='696' y='454' text-anchor='end' font-size='24' font-weight='bold' fill='#b45309' font-family='DejaVu Sans, Arial, sans-serif'>50%</text>
+<text x='64' y='484' text-anchor='start' font-size='17' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>of U.S. AI chip shipments, maximum</text>
+<rect x='40' y='528' width='680' height='118' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='528' width='14' height='118' rx='7' fill='#1d4ed8'/>
+<text x='78' y='570' text-anchor='start' font-size='21' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>1  AI Overwatch Act</text>
+<text x='78' y='600' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Export licenses for advanced AI chips</text>
+<text x='78' y='626' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>to China and countries of concern</text>
+<rect x='40' y='662' width='680' height='118' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='662' width='14' height='118' rx='7' fill='#0f766e'/>
+<text x='78' y='704' text-anchor='start' font-size='21' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>2  Chip Security Act</text>
+<text x='78' y='734' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Location verification on AI chips</text>
+<text x='78' y='760' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>so they cannot be diverted</text>
+<rect x='40' y='796' width='680' height='118' rx='14' fill='#f1f5f9' stroke='#cbd5e1' stroke-width='2'/>
+<rect x='40' y='796' width='14' height='118' rx='7' fill='#6d28d9'/>
+<text x='78' y='838' text-anchor='start' font-size='21' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>3  MATCH Act</text>
+<text x='78' y='868' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>Allies limit chipmaking gear sales,</text>
+<text x='78' y='894' text-anchor='start' font-size='18' font-weight='normal' fill='#475569' font-family='DejaVu Sans, Arial, sans-serif'>including ASML DUV immersion tools</text>
+<text x='380' y='938' text-anchor='middle' font-size='17' font-weight='bold' fill='#14213d' font-family='DejaVu Sans, Arial, sans-serif'>House passed 331-0 on 21 Dec 2026, now to Trump</text>
+</svg>
