@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" font-weight="bold" fill="#111827">Dynamic Debug toggles get much faster</text>
+<text x="40" y="86" font-size="18" fill="#4b5563">Wall-clock speedup, batched static-branch updates</text>
+<text x="40" y="150" font-size="18" fill="#111827">Idle bare-metal desktop</text>
+<rect x="40" y="162" width="420" height="36" rx="6" fill="#e5e7eb"/><rect x="40" y="162" width="42" height="36" rx="6" fill="#059669"/>
+<text x="478" y="188" font-size="20" font-weight="bold" fill="#111827">5 to 6x</text>
+<text x="40" y="252" font-size="18" fill="#111827">Under 2x CPU load</text>
+<rect x="40" y="264" width="420" height="36" rx="6" fill="#e5e7eb"/><rect x="40" y="264" width="34" height="36" rx="6" fill="#059669"/>
+<text x="478" y="290" font-size="20" font-weight="bold" fill="#111827">2.5 to 4.9x</text>
+<text x="40" y="354" font-size="18" fill="#111827">Contended virtual machine</text>
+<rect x="40" y="366" width="420" height="36" rx="6" fill="#e5e7eb"/><rect x="40" y="366" width="420" height="36" rx="6" fill="#059669"/>
+<text x="478" y="392" font-size="20" font-weight="bold" fill="#111827">28 to 62x</text>
+<text x="40" y="452" font-size="18" fill="#4b5563">Bars scaled to the 62x maximum. Toggle speed, not app speed.</text>
+</svg>

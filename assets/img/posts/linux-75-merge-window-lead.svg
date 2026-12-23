@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="630" fill="#0b1220"/>
+<rect x="60" y="50" width="1080" height="530" rx="16" fill="#0d1622" stroke="#2c4a6b" stroke-width="3"/>
+<rect x="60" y="50" width="1080" height="60" rx="16" fill="#16263c"/>
+<circle cx="100" cy="80" r="11" fill="#e74c3c"/><circle cx="136" cy="80" r="11" fill="#f2c14e"/><circle cx="172" cy="80" r="11" fill="#27ae60"/>
+<text x="600" y="90" font-size="26" fill="#9fb8cf" text-anchor="middle">Linux 7.5 merge window, December 23</text>
+<text x="100" y="175" font-size="34" font-weight="bold" fill="#7fd08a">Already merged</text>
+<text x="100" y="228" font-size="30" fill="#e8eef5">Big directories list 8 to 21% faster</text>
+<text x="100" y="280" font-size="30" fill="#e8eef5">Cheap FAT32 USB sticks write ~2x faster</text>
+<text x="100" y="332" font-size="30" fill="#e8eef5">CPPC boost on by default, dyndbg 5 to 6x</text>
+<text x="100" y="415" font-size="34" font-weight="bold" fill="#f2c14e">Still queued</text>
+<text x="100" y="468" font-size="30" fill="#e8eef5">AMD RDNA5 / GFX13, Intel Xe3P defaults</text>
+<text x="100" y="520" font-size="30" fill="#e8eef5">In-kernel QUIC, crypto speedups</text>
+</svg>
