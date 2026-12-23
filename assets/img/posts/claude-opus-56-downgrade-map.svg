@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" role="img">
+<rect width="760" height="700" fill="#ffffff"/>
+<text x="380" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Who answers when Opus 5.6 will not</text>
+<text x="380" y="82" text-anchor="middle" font-size="17" fill="#475569" font-family="DejaVu Sans, Arial, sans-serif">Flagged requests move to an older model, with a notice</text>
+<rect x="40" y="112" width="680" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="40" y="112" width="18" height="96" rx="8" fill="#b91c1c"/>
+<text x="84" y="150" font-size="21" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Biology</text>
+<text x="84" y="184" font-size="20" font-weight="bold" fill="#b91c1c" font-family="DejaVu Sans, Arial, sans-serif">Opus 5.6 to Opus 5</text>
+<rect x="40" y="226" width="680" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="40" y="226" width="18" height="96" rx="8" fill="#b45309"/>
+<text x="84" y="264" font-size="21" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Cryptography and advanced maths</text>
+<text x="84" y="298" font-size="20" font-weight="bold" fill="#b45309" font-family="DejaVu Sans, Arial, sans-serif">Opus 5.6 to Opus 5.5</text>
+<rect x="40" y="340" width="680" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="40" y="340" width="18" height="96" rx="8" fill="#1d4ed8"/>
+<text x="84" y="378" font-size="21" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">LLM pretraining (Opus 5.6 only)</text>
+<text x="84" y="412" font-size="20" font-weight="bold" fill="#1d4ed8" font-family="DejaVu Sans, Arial, sans-serif">Opus 5.6 to Opus 5.5</text>
+<rect x="40" y="454" width="680" height="96" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="40" y="454" width="18" height="96" rx="8" fill="#0f766e"/>
+<text x="84" y="492" font-size="21" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Cybersecurity exploits</text>
+<text x="84" y="526" font-size="20" font-weight="bold" fill="#0f766e" font-family="DejaVu Sans, Arial, sans-serif">Opus 5.6 to Opus 4.8</text>
+<text x="380" y="594" text-anchor="middle" font-size="18" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Sonnet 5.6 drops to Sonnet 5.5 or Sonnet 5</text>
+</svg>

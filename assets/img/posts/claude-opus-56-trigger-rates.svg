@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img">
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="380" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">How often Anthropic says this fires</text>
+<text x="380" y="82" text-anchor="middle" font-size="17" fill="#475569" font-family="DejaVu Sans, Arial, sans-serif">Share of sessions, per Anthropic at launch</text>
+<text x="40" y="140" font-size="19" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Biology classifier</text>
+<rect x="40" y="152" width="250" height="30" rx="6" fill="#b91c1c"/>
+<text x="302" y="175" font-size="20" font-weight="bold" fill="#b91c1c" font-family="DejaVu Sans, Arial, sans-serif">under 0.5%</text>
+<text x="40" y="216" font-size="19" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Cybersecurity classifier</text>
+<rect x="40" y="228" width="250" height="30" rx="6" fill="#0f766e"/>
+<text x="302" y="251" font-size="20" font-weight="bold" fill="#0f766e" font-family="DejaVu Sans, Arial, sans-serif">under 0.5%</text>
+<text x="40" y="292" font-size="19" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Cryptanalysis classifier</text>
+<rect x="40" y="304" width="50" height="30" rx="6" fill="#b45309"/>
+<text x="102" y="327" font-size="20" font-weight="bold" fill="#b45309" font-family="DejaVu Sans, Arial, sans-serif">under 0.1%</text>
+<text x="40" y="368" font-size="19" font-weight="bold" fill="#14213d" font-family="DejaVu Sans, Arial, sans-serif">Pretraining classifier</text>
+<rect x="40" y="380" width="50" height="30" rx="6" fill="#1d4ed8"/>
+<text x="102" y="403" font-size="20" font-weight="bold" fill="#1d4ed8" font-family="DejaVu Sans, Arial, sans-serif">under 0.1%</text>
+<text x="380" y="460" text-anchor="middle" font-size="17" fill="#475569" font-family="DejaVu Sans, Arial, sans-serif">Specialists hit these far more often than average users</text>
+</svg>
