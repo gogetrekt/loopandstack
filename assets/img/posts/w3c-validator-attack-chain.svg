@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="686" viewBox="0 0 760 686" role="img" aria-label="Attack chain from a supplied schema to internal W3C systems">
+<rect width="760" height="686" fill="#ffffff"/>
+<text x="30" y="42" font-family='Arial,Helvetica,sans-serif' font-size="27" font-weight="bold" fill="#0b2a4a">One request, then the keys to the building</text>
+<rect x="30" y="60" width="700" height="92" rx="14" fill="#eef4fb"/><text x="55" y="98" font-family='Arial,Helvetica,sans-serif' font-size="24" font-weight="bold" fill="#0b2a4a">1. Attacker names a schema</text><text x="55" y="132" font-family='Arial,Helvetica,sans-serif' font-size="19" fill="#33475c">schema or preset parameter, even a data: URL</text>
+<path d="M380 152 v26 M366 166 l14 14 l14 -14" stroke="#c0392b" stroke-width="5" fill="none"/>
+<rect x="30" y="186" width="700" height="92" rx="14" fill="#eef4fb"/><text x="55" y="224" font-family='Arial,Helvetica,sans-serif' font-size="24" font-weight="bold" fill="#0b2a4a">2. Checker compiles it</text><text x="55" y="258" font-family='Arial,Helvetica,sans-serif' font-size="19" fill="#33475c">Schematron becomes XSLT, run by Saxon 9.1</text>
+<path d="M380 278 v26 M366 292 l14 14 l14 -14" stroke="#c0392b" stroke-width="5" fill="none"/>
+<rect x="30" y="312" width="700" height="92" rx="14" fill="#fdecea"/><text x="55" y="350" font-family='Arial,Helvetica,sans-serif' font-size="24" font-weight="bold" fill="#0b2a4a">3. XPath calls Java</text><text x="55" y="384" font-family='Arial,Helvetica,sans-serif' font-size="19" fill="#33475c">java.lang.Runtime.exec() runs server commands</text>
+<path d="M380 404 v26 M366 418 l14 14 l14 -14" stroke="#c0392b" stroke-width="5" fill="none"/>
+<rect x="30" y="438" width="700" height="92" rx="14" fill="#eef4fb"/><text x="55" y="476" font-family='Arial,Helvetica,sans-serif' font-size="24" font-weight="bold" fill="#0b2a4a">4. Found keys open more doors</text><text x="55" y="510" font-family='Arial,Helvetica,sans-serif' font-size="19" fill="#33475c">SSH keys, config and backup credentials</text>
+<path d="M380 530 v26 M366 544 l14 14 l14 -14" stroke="#c0392b" stroke-width="5" fill="none"/>
+<rect x="30" y="564" width="700" height="92" rx="14" fill="#fdecea"/><text x="55" y="602" font-family='Arial,Helvetica,sans-serif' font-size="24" font-weight="bold" fill="#0b2a4a">5. 32 hours inside</text><text x="55" y="636" font-family='Arial,Helvetica,sans-serif' font-size="19" fill="#33475c">Mailboxes, member records, password hashes</text>
+</svg>
