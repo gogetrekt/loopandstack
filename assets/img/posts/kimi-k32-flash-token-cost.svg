@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="Bar chart: Kimi K3.2 Flash uses 277,000 output tokens per task versus 81,200 for K3.1 Pro, but output cost per task is about 33 cents versus 81 cents">
+<rect width="760" height="430" fill="#f8f9fb"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#1a1d23">Cheap tokens, lots of them</text>
+<text x="36" y="78" font-family="sans-serif" font-size="18" fill="#555c66">Output tokens per task, Artificial Analysis Intelligence Index</text>
+<text x="36" y="128" font-family="sans-serif" font-size="18" fill="#1a1d23">K3.2 Flash</text>
+<rect x="36" y="140" width="560" height="44" rx="6" fill="#2f6fed"/>
+<text x="612" y="170" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1a1d23">277k</text>
+<text x="36" y="228" font-family="sans-serif" font-size="18" fill="#1a1d23">K3.1 Pro</text>
+<rect x="36" y="240" width="164" height="44" rx="6" fill="#9aa7b8"/>
+<text x="216" y="270" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1a1d23">81k</text>
+<text x="36" y="332" font-family="sans-serif" font-size="18" fill="#555c66">Output cost for that task at list prices:</text>
+<text x="36" y="372" font-family="sans-serif" font-size="20" font-weight="bold" fill="#2f6fed">Flash about $0.33</text>
+<text x="330" y="372" font-family="sans-serif" font-size="20" font-weight="bold" fill="#555c66">Pro about $0.81</text>
+<text x="36" y="406" font-family="sans-serif" font-size="17" fill="#555c66">3.4x the tokens, still roughly 59% cheaper on output.</text>
+</svg>
