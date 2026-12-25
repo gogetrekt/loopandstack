@@ -11,7 +11,7 @@ tags:
 description: "Moonshot's first Flash model ties K3.1 Pro on an independent index at a fraction of the token price, then burns 3.4x the output tokens. The math still works, mostly."
 author: daniel
 image:
-  path: /assets/img/posts/kimi-k32-flash-pricing-lead.svg
+  path: /assets/img/posts/kimi-k32-flash-pricing-lead-v2.svg
   alt: "Moonshot's Kimi K3.2 Flash pricing table: $0.30 input, $1.20 output and $0.006 cached input per million tokens (Image: Moonshot AI)"
 og_image: /assets/og/kimi-k3-2-flash-is-cheap-fast-and-wordy.png
 faq:
@@ -39,8 +39,8 @@ One honest caveat before anyone budgets around this: you cannot buy it yet. As o
 
 Here is the part that made Hacker News sit up. [Artificial Analysis](https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/) scores Flash at 43 on its Intelligence Index v5.1, level with K3.1 Pro and MiniMax M4, five points ahead of DeepSeek V4.1 Flash 1214 at 38. On AA-Briefcase, its multistep office and research test, Flash reached 1,747 Elo, a hair under GPT-6.3 Astra's 1,750. Moonshot's own 33-row table, run at Max reasoning effort with temperature 1.0 and top-p 0.95, has Flash beating DeepSeek's Flash on most rows, including APEX-Agents at 76.2 and a GDP.pdf score of 49.0, while Claude Opus 5.5 still takes the hard end of the table. Moonshot is candid about that: Pro remains stronger on demanding tasks, and a gap to frontier models remains. When a vendor volunteers that sentence, I tend to believe the rest of the page a bit more.
 
-![Moonshot's benchmark table for Kimi K3.2 Flash against DeepSeek V4.1 Flash, MiniMax M4, GPT 6.2 Sol and Claude Opus 5.5](/assets/img/posts/kimi-k32-flash-benchmarks.svg)
-*The top half of Moonshot's table. Blue is a Flash win, grey is somebody else's. The coding rows are closer than the price gap suggests. (Image: Moonshot AI)*
+![Moonshot's benchmark table for Kimi K3.2 Flash against DeepSeek V4.1 Flash, MiniMax M4, GPT 6.2 Sol and Claude Opus 5.5](/assets/img/posts/kimi-k32-flash-benchmarks-v2.svg)
+*Selected rows from Moonshot's benchmark table. The coding rows are closer than the price gap suggests. (Data: Moonshot AI)*
 
 Then the verbosity number lands. Artificial Analysis measured roughly 277,000 output tokens per Intelligence Index task for Flash, against 81,200 for K3.1 Pro. That is 3.4 times as much output, among the highest averages on the index. Moonshot's own limitations section basically confesses to it in advance: Flash over-explains ("sometimes you ask for a sentence and get an essay"), overthinks at Max reasoning effort, and occasionally wanders into files outside a task's scope.
 
