@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-label="How the anacron backdoor triggers: a 4 KB file in /tmp matches a hidden hash, becomes a hidden job, and runs as root">
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="380" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#14161a">How the trigger works</text>
+<g font-family="sans-serif" font-size="21" fill="#14161a">
+<rect x="90" y="70" width="580" height="78" rx="12" fill="#eef1f6" stroke="#3a3f4a" stroke-width="2"/>
+<text x="380" y="103" text-anchor="middle" font-weight="bold">A file appears in /tmp</text>
+<text x="380" y="132" text-anchor="middle" font-size="19" fill="#444c5c">named anacron-XXXXXXX, exactly 4 KB</text>
+<path d="M380 148 L380 182" stroke="#d70a53" stroke-width="4"/>
+<path d="M368 172 L380 190 L392 172" fill="none" stroke="#d70a53" stroke-width="4"/>
+<rect x="90" y="196" width="580" height="78" rx="12" fill="#eef1f6" stroke="#3a3f4a" stroke-width="2"/>
+<text x="380" y="229" text-anchor="middle" font-weight="bold">Its SHA-256 matches a hidden hash</text>
+<text x="380" y="258" text-anchor="middle" font-size="19" fill="#444c5c">base64, disguised as sample error text</text>
+<path d="M380 274 L380 308" stroke="#d70a53" stroke-width="4"/>
+<path d="M368 298 L380 316 L392 298" fill="none" stroke="#d70a53" stroke-width="4"/>
+<rect x="90" y="322" width="580" height="78" rx="12" fill="#eef1f6" stroke="#3a3f4a" stroke-width="2"/>
+<text x="380" y="355" text-anchor="middle" font-weight="bold">It becomes a hidden job</text>
+<text x="380" y="384" text-anchor="middle" font-size="19" fill="#444c5c">kept out of anacron's log messages</text>
+<path d="M380 400 L380 434" stroke="#d70a53" stroke-width="4"/>
+<path d="M368 424 L380 442 L392 424" fill="none" stroke="#d70a53" stroke-width="4"/>
+<rect x="90" y="448" width="580" height="78" rx="12" fill="#3d0f22" stroke="#d70a53" stroke-width="2"/>
+<text x="380" y="481" text-anchor="middle" font-weight="bold" fill="#ff7aa8">The file runs as root</text>
+<text x="380" y="510" text-anchor="middle" font-size="19" fill="#e6e9f0">dressed up as anacron's mailer command</text>
+</g>
+</svg>

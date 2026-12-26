@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="Terminal check: dpkg-query shows the anacron version, below 2.3-46 is clean, 2.3-46 to 2.3-53 is affected, 2.3-53.1 is fixed">
+<rect width="760" height="430" fill="#14161a"/>
+<rect x="25" y="25" width="710" height="380" rx="14" fill="#1d2026" stroke="#3a3f4a" stroke-width="2"/>
+<g font-family="monospace" font-size="20">
+<text x="55" y="80" fill="#9ece6a">$ dpkg-query -W anacron</text>
+<text x="55" y="122" fill="#e6e9f0">anacron  2.3-43   Debian 13: clean</text>
+<text x="55" y="164" fill="#ff7aa8">anacron  2.3-53   affected, update now</text>
+<text x="55" y="206" fill="#9ece6a">anacron  2.3-53.1 fixed</text>
+<text x="55" y="262" fill="#9ece6a">$ sudo apt update</text>
+<text x="55" y="304" fill="#9ece6a">$ sudo apt install --only-upgrade anacron</text>
+<text x="55" y="360" font-family="sans-serif" font-size="19" fill="#8a93a6">Ubuntu 26.10 fixed version: 2.3-50ubuntu1.1</text>
+</g>
+</svg>

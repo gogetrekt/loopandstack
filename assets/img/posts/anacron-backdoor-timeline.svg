@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-label="Timeline: bug filed November 2025, backdoor commit December 2025, disclosure and Debian fix December 24 2026, Ubuntu fix December 25">
+<rect width="760" height="470" fill="#ffffff"/>
+<text x="380" y="44" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#14161a">A year in the archive</text>
+<line x1="215" y1="80" x2="215" y2="430" stroke="#c9d1de" stroke-width="4"/>
+<g font-family="sans-serif" font-size="20" fill="#14161a">
+<circle cx="215" cy="100" r="10" fill="#8a93a6"/>
+<text x="195" y="108" text-anchor="end" font-weight="bold">18 Nov 2025</text>
+<text x="245" y="108">Bug asks for script hash checks</text>
+<circle cx="215" cy="160" r="10" fill="#d70a53"/>
+<text x="195" y="168" text-anchor="end" font-weight="bold">16 Dec 2025</text>
+<text x="245" y="168">Commit adds the feature, and the trap</text>
+<circle cx="215" cy="220" r="10" fill="#d70a53"/>
+<text x="195" y="228" text-anchor="end" font-weight="bold">18 Dec 2025</text>
+<text x="245" y="228">2.3-46 enters Debian unstable</text>
+<circle cx="215" cy="280" r="10" fill="#d70a53"/>
+<text x="195" y="288" text-anchor="end" font-weight="bold">Oct 2026</text>
+<text x="245" y="288">Ubuntu 26.10 ships it by default</text>
+<circle cx="215" cy="340" r="10" fill="#3fb968"/>
+<text x="195" y="348" text-anchor="end" font-weight="bold">23 Dec 2026</text>
+<text x="245" y="348">Google tells Debian's security team</text>
+<circle cx="215" cy="400" r="10" fill="#3fb968"/>
+<text x="195" y="408" text-anchor="end" font-weight="bold">24-25 Dec</text>
+<text x="245" y="408">Disclosure, Debian and Ubuntu fixes</text>
+</g>
+</svg>

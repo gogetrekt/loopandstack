@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Terminal showing dpkg-query for anacron, with versions 2.3-46 to 2.3-53 marked backdoored">
+<rect width="1200" height="630" fill="#14161a"/>
+<rect x="60" y="55" width="1080" height="520" rx="18" fill="#1d2026" stroke="#3a3f4a" stroke-width="2"/>
+<circle cx="105" cy="100" r="11" fill="#d70a53"/>
+<circle cx="145" cy="100" r="11" fill="#e8b93e"/>
+<circle cx="185" cy="100" r="11" fill="#3fb968"/>
+<text x="105" y="185" font-family="monospace" font-size="40" fill="#9ece6a">$ dpkg-query -W anacron</text>
+<text x="105" y="255" font-family="monospace" font-size="40" fill="#e6e9f0">anacron&#160;&#160;2.3-53</text>
+<rect x="95" y="300" width="1010" height="105" rx="12" fill="#3d0f22" stroke="#d70a53" stroke-width="2"/>
+<text x="125" y="348" font-family="sans-serif" font-size="38" font-weight="bold" fill="#ff7aa8">2.3-46 to 2.3-53: backdoored</text>
+<text x="125" y="392" font-family="sans-serif" font-size="30" fill="#e6e9f0">CVE-2026-159651, runs a hidden 4 KB file as root</text>
+<text x="105" y="480" font-family="monospace" font-size="34" fill="#8a93a6">fixed: 2.3-53.1 (Debian, Kali)</text>
+<text x="105" y="532" font-family="monospace" font-size="34" fill="#8a93a6">fixed: 2.3-50ubuntu1.1 (Ubuntu 26.10)</text>
+</svg>
