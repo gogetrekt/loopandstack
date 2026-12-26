@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="534" viewBox="0 0 760 534" font-family="sans-serif">
+<rect width="760" height="534" fill="#111827"/>
+<text x="36" y="48" font-size="26" font-weight="bold" fill="#f9fafb">Reported wear on new handhelds</text>
+<text x="36" y="80" font-size="18" fill="#d1d5db">Rated storage life already used, worst reports</text>
+<text x="36" y="144" font-size="18" fill="#f9fafb">Fresh chip (expected)</text>
+<rect x="250" y="120" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="250" y="120" width="59" height="30" rx="6" fill="#34d399"/>
+<text x="672" y="144" font-size="20" font-weight="bold" fill="#f9fafb">0-10%</text>
+<text x="36" y="208" font-size="18" fill="#f9fafb">Anbernic RG 476H</text>
+<rect x="250" y="184" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="543" y="184" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="208" font-size="20" font-weight="bold" fill="#f9fafb">50-60%</text>
+<text x="36" y="272" font-size="18" fill="#f9fafb">Anbernic RG DDS</text>
+<rect x="250" y="248" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="484" y="248" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="272" font-size="20" font-weight="bold" fill="#f9fafb">40-50%</text>
+<text x="36" y="336" font-size="18" fill="#f9fafb">Mangmi Air X Pro</text>
+<rect x="250" y="312" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="484" y="312" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="336" font-size="20" font-weight="bold" fill="#f9fafb">40-50%</text>
+<text x="36" y="400" font-size="18" fill="#f9fafb">Mangmi Air Y Pro</text>
+<rect x="250" y="376" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="426" y="376" width="117" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="400" font-size="20" font-weight="bold" fill="#f9fafb">30-50%</text>
+<text x="36" y="464" font-size="18" fill="#f9fafb">Anbernic RG 55G1 / 47G1</text>
+<rect x="250" y="440" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="426" y="440" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="464" font-size="20" font-weight="bold" fill="#f9fafb">30-40%</text>
+</svg>

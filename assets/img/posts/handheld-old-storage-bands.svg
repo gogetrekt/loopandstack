@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="406" viewBox="0 0 760 406" font-family="sans-serif">
+<rect width="760" height="406" fill="#111827"/>
+<text x="36" y="48" font-size="26" font-weight="bold" fill="#f9fafb">How to read the hex code</text>
+<text x="36" y="80" font-size="18" fill="#d1d5db">Lifetime A and B are separate estimates, do not add them</text>
+<text x="36" y="144" font-size="18" fill="#f9fafb">0x01</text>
+<rect x="250" y="120" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="250" y="120" width="59" height="30" rx="6" fill="#34d399"/>
+<text x="672" y="144" font-size="20" font-weight="bold" fill="#f9fafb">0-10%</text>
+<text x="36" y="208" font-size="18" fill="#f9fafb">0x04</text>
+<rect x="250" y="184" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="426" y="184" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="208" font-size="20" font-weight="bold" fill="#f9fafb">30-40%</text>
+<text x="36" y="272" font-size="18" fill="#f9fafb">0x05</text>
+<rect x="250" y="248" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="484" y="248" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="272" font-size="20" font-weight="bold" fill="#f9fafb">40-50%</text>
+<text x="36" y="336" font-size="18" fill="#f9fafb">0x06</text>
+<rect x="250" y="312" width="410" height="30" rx="6" fill="#374151"/>
+<rect x="543" y="312" width="59" height="30" rx="6" fill="#f87171"/>
+<text x="672" y="336" font-size="20" font-weight="bold" fill="#f9fafb">50-60%</text>
+</svg>
