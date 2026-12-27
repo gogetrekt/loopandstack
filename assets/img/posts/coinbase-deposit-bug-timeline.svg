@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450" font-family="Arial,Helvetica,sans-serif">
+<rect width="760" height="450" fill="#ffffff"/>
+<text x="30" y="42" font-size="26" font-weight="bold" fill="#111">Christmas Day, hour by hour</text>
+<text x="30" y="72" font-size="17" fill="#555">Tracker reports and Coinbase statements, December 2026.</text>
+<line x1="52" y1="100" x2="52" y2="410" stroke="#0052ff" stroke-width="3"/>
+<circle cx="52" cy="112" r="8" fill="#0052ff"/>
+<text x="78" y="118" font-size="18" font-weight="bold" fill="#111">Aug 13</text>
+<text x="78" y="144" font-size="17" fill="#444">First small test withdrawal traced, 2.176 USDC</text>
+<circle cx="52" cy="176" r="8" fill="#0052ff"/>
+<text x="78" y="182" font-size="18" font-weight="bold" fill="#111">Dec 25, morning</text>
+<text x="78" y="208" font-size="17" fill="#444">Withdrawals spike across 40+ wallets</text>
+<circle cx="52" cy="240" r="8" fill="#0052ff"/>
+<text x="78" y="246" font-size="18" font-weight="bold" fill="#111">Dec 25, 12:10 UTC</text>
+<text x="78" y="272" font-size="17" fill="#444">Coinbase Support: corporate cash taken, bug patched</text>
+<circle cx="52" cy="304" r="8" fill="#0052ff"/>
+<text x="78" y="310" font-size="18" font-weight="bold" fill="#111">Dec 25, 13:06 UTC</text>
+<text x="78" y="336" font-size="17" fill="#444">CSO Lunglhofer names a deposit processing bug</text>
+<circle cx="52" cy="368" r="8" fill="#0052ff"/>
+<text x="78" y="374" font-size="18" font-weight="bold" fill="#111">Dec 26</text>
+<text x="78" y="400" font-size="17" fill="#444">~$604k USDC traced to Bybit, freeze reported</text>
+</svg>

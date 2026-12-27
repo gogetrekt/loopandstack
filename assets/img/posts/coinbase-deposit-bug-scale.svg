@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="374" viewBox="0 0 760 374" font-family="Arial,Helvetica,sans-serif">
+<rect width="760" height="374" fill="#ffffff"/>
+<text x="30" y="42" font-size="26" font-weight="bold" fill="#111">Is $86 million a “small amount”?</text>
+<text x="30" y="72" font-size="17" fill="#555">Tracker high estimate against Coinbase Q3 2026 filing figures.</text>
+<text x="30" y="125" font-size="18" fill="#111">Tracker estimate (high)</text>
+<rect x="30" y="133" width="369" height="30" rx="4" fill="#c0392b"/>
+<text x="411" y="156" font-size="20" font-weight="bold" fill="#111">$86M</text>
+<text x="30" y="203" font-size="18" fill="#111">Q3 operating income</text>
+<rect x="30" y="211" width="265" height="30" rx="4" fill="#0052ff"/>
+<text x="307" y="234" font-size="20" font-weight="bold" fill="#111">$61.7M</text>
+<text x="30" y="281" font-size="18" fill="#111">Adjusted net income, Q3</text>
+<rect x="30" y="289" width="334" height="30" rx="4" fill="#2f7bff"/>
+<text x="376" y="312" font-size="20" font-weight="bold" fill="#111">$77.7M</text>
+</svg>
