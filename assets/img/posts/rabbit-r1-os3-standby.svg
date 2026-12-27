@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Arial,Helvetica,sans-serif">
+<rect width="760" height="340" fill="#ffffff"/>
+<text x="30" y="42" font-size="26" font-weight="bold" fill="#111">Standby, same 1,000mAh battery</text>
+<text x="30" y="72" font-size="17" fill="#555">Rabbit's claim for OS3, not an independent test.</text>
+<text x="30" y="122" font-size="18" fill="#111">R1 at launch (2024)</text>
+<rect x="30" y="132" width="72" height="32" rx="4" fill="#999999"/>
+<text x="114" y="156" font-size="20" font-weight="bold" fill="#111">~6 hours</text>
+<text x="30" y="212" font-size="18" fill="#111">R1 on OS3 (claimed)</text>
+<rect x="30" y="222" width="360" height="32" rx="4" fill="#ff4d00"/>
+<rect x="390" y="222" width="120" height="32" rx="4" fill="#ffb59d"/>
+<text x="522" y="246" font-size="20" font-weight="bold" fill="#111">30 to 40 hours</text>
+<text x="30" y="300" font-size="17" fill="#555">Solid bar is 30 hours. Pale bar is the extra 10 Rabbit claims.</text>
+</svg>

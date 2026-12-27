@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" font-family="Arial,Helvetica,sans-serif">
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="30" y="42" font-size="26" font-weight="bold" fill="#111">Where the work actually happens now</text>
+<text x="30" y="72" font-size="17" fill="#555">The R1 asks. Your computers do the work.</text>
+<rect x="230" y="95" width="300" height="72" rx="12" fill="#ff4d00"/>
+<text x="380" y="128" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">Rabbit R1</text>
+<text x="380" y="153" font-size="17" fill="#ffffff" text-anchor="middle">press, talk, scroll</text>
+<line x1="380" y1="167" x2="380" y2="205" stroke="#111" stroke-width="3"/>
+<polygon points="370,205 390,205 380,222" fill="#111"/>
+<rect x="180" y="228" width="400" height="72" rx="12" fill="#111111"/>
+<text x="380" y="261" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">rabbit OS3 account</text>
+<text x="380" y="286" font-size="17" fill="#ffffff" text-anchor="middle">same memory on web, Telegram, iMessage</text>
+<line x1="380" y1="300" x2="380" y2="338" stroke="#111" stroke-width="3"/>
+<polygon points="370,338 390,338 380,355" fill="#111"/>
+<rect x="30" y="361" width="700" height="110" rx="12" fill="#f2f2f2"/>
+<text x="380" y="398" font-size="21" font-weight="bold" fill="#111" text-anchor="middle">Up to 20 of your computers</text>
+<text x="380" y="428" font-size="17" fill="#333" text-anchor="middle">Mac, Windows or Linux agents with access</text>
+<text x="380" y="452" font-size="17" fill="#333" text-anchor="middle">to that machine's files and apps</text>
+</svg>
