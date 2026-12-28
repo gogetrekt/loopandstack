@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="380" fill="#101418"/>
+
+<text x="40" y="52" font-size="26" font-weight="bold" fill="#f2f4f6">Pin speed claims, Gbps per pin</text>
+<text x="40" y="84" font-size="18" fill="#aeb8c2">Company figures, not independent tests. Nobody is far ahead.</text>
+<text x="40" y="144" font-size="18" fill="#f2f4f6">SK hynix HBM4E</text><rect x="230" y="120" width="391" height="34" rx="4" fill="#e8b13a"/><text x="629" y="145" font-size="20" font-weight="bold" fill="#f2f4f6">over 16</text><text x="40" y="222" font-size="18" fill="#f2f4f6">Micron HBM4E</text><rect x="230" y="198" width="382" height="34" rx="4" fill="#4da3ff"/><text x="620" y="223" font-size="20" font-weight="bold" fill="#f2f4f6">up to 16</text><text x="40" y="300" font-size="18" fill="#f2f4f6">Samsung HBM4E</text><rect x="230" y="276" width="334" height="34" rx="4" fill="#58c98a"/><text x="572" y="301" font-size="20" font-weight="bold" fill="#f2f4f6">14 stable, to 16</text>
+</svg>
