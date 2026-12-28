@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="486" viewBox="0 0 760 486" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="486" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" font-weight="bold" fill="#111827">Less peak memory, frame threading</text>
+<text x="40" y="86" font-size="18" fill="#4b5563">Range measured by the project, by resolution</text>
+<text x="40" y="130" font-size="18" fill="#111827">1080p</text>
+<rect x="40" y="142" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="172" y="142" width="242" height="34" rx="6" fill="#1f56a8"/>
+<text x="500" y="168" font-size="21" font-weight="bold" fill="#111827">6 to 17% less</text>
+<text x="40" y="222" font-size="18" fill="#111827">4K</text>
+<rect x="40" y="234" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="128" y="234" width="198" height="34" rx="6" fill="#1f56a8"/>
+<text x="500" y="260" font-size="21" font-weight="bold" fill="#111827">4 to 13% less</text>
+<text x="40" y="314" font-size="18" fill="#111827">8K</text>
+<rect x="40" y="326" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="95" y="326" width="187" height="34" rx="6" fill="#1f56a8"/>
+<text x="500" y="352" font-size="21" font-weight="bold" fill="#111827">2.5 to 11% less</text>
+<text x="40" y="412" font-size="18" fill="#4b5563">The block buffer between passes is now 4x smaller.</text></svg>

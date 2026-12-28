@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="486" viewBox="0 0 760 486" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="486" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" font-weight="bold" fill="#111827">Faster, mostly where threads pile up</text>
+<text x="40" y="86" font-size="18" fill="#4b5563">1080p decoding speed gain over 1.5.5, VideoLAN figures</text>
+<text x="40" y="130" font-size="18" fill="#111827">4 to 8 threads</text>
+<rect x="40" y="142" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="40" y="142" width="33" height="34" rx="6" fill="#e67e00"/>
+<text x="500" y="168" font-size="21" font-weight="bold" fill="#111827">2 to 3% faster</text>
+<text x="40" y="222" font-size="18" fill="#111827">32 threads</text>
+<rect x="40" y="234" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="40" y="234" width="132" height="34" rx="6" fill="#e67e00"/>
+<text x="500" y="260" font-size="21" font-weight="bold" fill="#111827">about 12% faster</text>
+<text x="40" y="314" font-size="18" fill="#111827">64 threads</text>
+<rect x="40" y="326" width="440" height="34" rx="6" fill="#e5e7eb"/>
+<rect x="40" y="326" width="440" height="34" rx="6" fill="#e67e00"/>
+<text x="500" y="352" font-size="21" font-weight="bold" fill="#111827">about 40% faster</text>
+<text x="40" y="412" font-size="18" fill="#4b5563">At 64 threads: roughly 1,500 fps before, 2,120 fps after.</text></svg>

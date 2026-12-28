@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="40" y="52" font-size="26" font-weight="bold" fill="#111827">The serial pass got shorter</text>
+<text x="40" y="86" font-size="18" fill="#4b5563">Loop filter masks move to the parallel pass in 1.6.0</text>
+<text x="40" y="140" font-size="18" font-weight="bold" fill="#111827">1.5.5</text>
+<rect x="40" y="154" width="330" height="72" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="60" y="184" font-size="18" fill="#111827">Entropy decode</text>
+<text x="60" y="210" font-size="18" fill="#b45309">+ loop filter masks</text>
+<text x="382" y="198" font-size="24" fill="#4b5563">&#8594;</text>
+<rect x="420" y="154" width="300" height="72" rx="8" fill="#e8eff8" stroke="#1f56a8"/>
+<text x="440" y="184" font-size="18" fill="#111827">Reconstruction</text>
+<text x="440" y="210" font-size="18" fill="#4b5563">makes the pixels</text>
+<text x="40" y="282" font-size="18" font-weight="bold" fill="#111827">1.6.0</text>
+<rect x="40" y="296" width="330" height="72" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="60" y="326" font-size="18" fill="#111827">Entropy decode</text>
+<text x="60" y="352" font-size="18" fill="#4b5563">reads the bits only</text>
+<text x="382" y="340" font-size="24" fill="#4b5563">&#8594;</text>
+<rect x="420" y="296" width="300" height="72" rx="8" fill="#e8eff8" stroke="#1f56a8"/>
+<text x="440" y="326" font-size="18" fill="#111827">Reconstruction</text>
+<text x="440" y="352" font-size="18" fill="#b45309">+ loop filter masks</text>
+<text x="40" y="414" font-size="18" fill="#4b5563">The next frame can start sooner, and it matters more with more cores.</text>
+</svg>
