@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-label="Chart comparing Anthropic OAuth credential lifetimes: access token at most one hour, refresh token up to one year, client secret until rotated">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="36" y="52" font-family="sans-serif" font-size="27" font-weight="bold" fill="#111827">Why the refresh token is the scary one</text>
+<text x="36" y="84" font-family="sans-serif" font-size="18" fill="#4b5563">Maximum lifetimes in Anthropic's Claude Platform OAuth docs</text>
+<text x="36" y="140" font-family="sans-serif" font-size="19" fill="#111827">Access token</text>
+<rect x="36" y="154" width="26" height="34" rx="5" fill="#2563eb"/>
+<text x="76" y="180" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111827">at most 1 hour</text>
+<text x="36" y="244" font-family="sans-serif" font-size="19" fill="#111827">Refresh token</text>
+<rect x="36" y="258" width="688" height="34" rx="5" fill="#dc2626"/>
+<text x="36" y="326" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111827">up to 1 year, mints new access tokens</text>
+<text x="36" y="374" font-family="sans-serif" font-size="19" fill="#111827">Client secret</text>
+<text x="220" y="374" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111827">until you rotate it</text>
+<text x="36" y="414" font-family="sans-serif" font-size="17" fill="#4b5563">Bar lengths are illustrative, not to scale.</text>
+</svg>

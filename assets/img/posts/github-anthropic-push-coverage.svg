@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-label="Diagram of GitHub push protection coverage: user level on by default for public repositories, repository level off by default, organization private repositories need GitHub Secret Protection">
+<rect width="760" height="480" fill="#ffffff"/>
+<text x="36" y="52" font-family="sans-serif" font-size="27" font-weight="bold" fill="#111827">The block only fires where it is switched on</text>
+<rect x="36" y="82" width="688" height="104" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<text x="62" y="124" font-family="sans-serif" font-size="21" font-weight="bold" fill="#065f46">Your account, public repos</text>
+<text x="62" y="158" font-family="sans-serif" font-size="19" fill="#111827">Push protection for users: on by default</text>
+<rect x="36" y="206" width="688" height="104" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="62" y="248" font-family="sans-serif" font-size="21" font-weight="bold" fill="#92400e">A specific repository</text>
+<text x="62" y="282" font-family="sans-serif" font-size="19" fill="#111827">Repository push protection: off by default,</text>
+<text x="62" y="306" font-family="sans-serif" font-size="19" fill="#111827">an admin has to enable it</text>
+<rect x="36" y="330" width="688" height="104" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="62" y="372" font-family="sans-serif" font-size="21" font-weight="bold" fill="#991b1b">Org private and internal repos</text>
+<text x="62" y="406" font-family="sans-serif" font-size="19" fill="#111827">Need GitHub Secret Protection</text>
+</svg>
