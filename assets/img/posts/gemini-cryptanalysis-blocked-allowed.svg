@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="560" fill="#101828"/>
+<text x="36" y="52" font-size="27" font-weight="bold" fill="#ffffff">Gemini cryptanalysis safeguards</text>
+<text x="36" y="84" font-size="18" fill="#b8c4d6">Carbon and Neon, rolling out from Dec 27</text>
+<rect x="36" y="110" width="330" height="410" rx="14" fill="#3a1d24"/>
+<rect x="394" y="110" width="330" height="410" rx="14" fill="#17352a"/>
+<text x="60" y="152" font-size="22" font-weight="bold" fill="#ff9aa8">Blocked</text>
+<text x="418" y="152" font-size="22" font-weight="bold" fill="#8fe3bb">Still allowed</text>
+<text x="60" y="200" font-size="20" fill="#ffffff">Break widely used</text>
+<text x="60" y="236" font-size="20" fill="#ffffff">cryptographic schemes</text>
+<text x="60" y="308" font-size="20" fill="#ffffff">Weaken hardness</text>
+<text x="60" y="344" font-size="20" fill="#ffffff">assumptions</text>
+<text x="60" y="416" font-size="20" fill="#ffffff">Narrow complexity-class</text>
+<text x="60" y="452" font-size="20" fill="#ffffff">gaps affecting crypto</text>
+<text x="418" y="200" font-size="20" fill="#ffffff">Port code to post-quantum</text>
+<text x="418" y="236" font-size="20" fill="#ffffff">cryptography</text>
+<text x="418" y="308" font-size="20" fill="#ffffff">Security reviews and</text>
+<text x="418" y="344" font-size="20" fill="#ffffff">defensive operations</text>
+<text x="418" y="416" font-size="20" fill="#ffffff">Textbook study, math</text>
+<text x="418" y="452" font-size="20" fill="#ffffff">proofs and checking</text>
+</svg>
