@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Terminal showing su printing a UTF-7 encoded German error message that runs past its end into attacker bytes">
+<rect width="1200" height="630" fill="#101216"/>
+<rect x="55" y="48" width="1090" height="534" rx="18" fill="#1b1e24" stroke="#3a3f4a" stroke-width="2"/>
+<circle cx="100" cy="92" r="11" fill="#d70a53"/><circle cx="140" cy="92" r="11" fill="#e8b93e"/><circle cx="180" cy="92" r="11" fill="#3fb968"/>
+<text x="100" y="168" font-family="monospace" font-size="33" fill="#9ece6a">$ OUTPUT_CHARSET=UTF-7//... LANGUAGE=de su -Z</text>
+<text x="100" y="248" font-family="monospace" font-size="40" fill="#e6e9f0">+ACU-s: Ung+APw-ltige Option -- +ACU-c</text>
+<rect x="90" y="282" width="1020" height="92" rx="12" fill="#3d0f22" stroke="#d70a53" stroke-width="2"/>
+<text x="120" y="342" font-family="monospace" font-size="40" fill="#ff7aa8">+AA56.02657.02658.02659...</text>
+<text x="100" y="438" font-family="sans-serif" font-size="32" fill="#e6e9f0">The message should have ended. It kept reading</text>
+<text x="100" y="484" font-family="sans-serif" font-size="32" fill="#e6e9f0">into bytes the caller controlled, as root.</text>
+<text x="100" y="548" font-family="monospace" font-size="30" fill="#8a93a6">CVE-2026-136270 · glibc 2.2 to 2.44 · CVSS 7.8</text>
+</svg>
