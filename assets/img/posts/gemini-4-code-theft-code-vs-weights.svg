@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Arial, sans-serif">
+<rect width="760" height="460" fill="#f8f9fa"/>
+<text x="36" y="52" font-size="27" font-weight="bold" fill="#202124">The word Google did not use</text>
+<rect x="36" y="82" width="330" height="320" rx="18" fill="#e8f0fe"/>
+<text x="62" y="132" font-size="24" font-weight="bold" fill="#174ea6">Code: confirmed taken</text>
+<text x="62" y="180" font-size="19" fill="#202124">Software around the model:</text>
+<text x="62" y="215" font-size="19" fill="#202124">serving, testing, tooling,</text>
+<text x="62" y="250" font-size="19" fill="#202124">configuration. Useful to a</text>
+<text x="62" y="285" font-size="19" fill="#202124">rival, hard to turn into a</text>
+<text x="62" y="320" font-size="19" fill="#202124">working copy on its own.</text>
+<rect x="394" y="82" width="330" height="320" rx="18" fill="#fce8e6"/>
+<text x="420" y="132" font-size="24" font-weight="bold" fill="#a50e0e">Weights: not mentioned</text>
+<text x="420" y="180" font-size="19" fill="#202124">The trained numbers that</text>
+<text x="420" y="215" font-size="19" fill="#202124">make the model behave as</text>
+<text x="420" y="250" font-size="19" fill="#202124">it does. With these, a copy</text>
+<text x="420" y="285" font-size="19" fill="#202124">can run elsewhere, minus</text>
+<text x="420" y="320" font-size="19" fill="#202124">the guardrails.</text>
+</svg>
