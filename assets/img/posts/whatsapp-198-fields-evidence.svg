@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="450" viewBox="0 0 760 450" role="img" aria-label="Evidence check: the record exists in code and worked with fictional inputs, but it is off by default and no upload to Meta was shown">
+<rect width="760" height="450" fill="#101216"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f5">What the teardown does and does not prove</text>
+<g font-family="sans-serif" font-size="18">
+<circle cx="58" cy="104" r="15" fill="#25d366"/><text x="58" y="111" text-anchor="middle" font-size="18" font-weight="bold" fill="#0b141a">✓</text>
+<text x="90" y="111" fill="#f2f3f5">198-field record exists in Mac 27.1.19 code</text>
+<circle cx="58" cy="162" r="15" fill="#25d366"/><text x="58" y="169" text-anchor="middle" font-size="18" font-weight="bold" fill="#0b141a">✓</text>
+<text x="90" y="169" fill="#f2f3f5">185 inputs tested with fictional data</text>
+<circle cx="58" cy="220" r="15" fill="#e8b93e"/><text x="58" y="227" text-anchor="middle" font-size="18" font-weight="bold" fill="#101216">!</text>
+<text x="90" y="227" fill="#f2f3f5">Main record gated off by default</text>
+<circle cx="58" cy="278" r="15" fill="#e06c5b"/><text x="58" y="285" text-anchor="middle" font-size="18" font-weight="bold" fill="#101216">?</text>
+<text x="90" y="285" fill="#f2f3f5">No upload of this record shown</text>
+<circle cx="58" cy="336" r="15" fill="#e06c5b"/><text x="58" y="343" text-anchor="middle" font-size="18" font-weight="bold" fill="#101216">?</text>
+<text x="90" y="343" fill="#f2f3f5">Who gets it switched on: unknown</text>
+<circle cx="58" cy="394" r="15" fill="#25d366"/><text x="58" y="401" text-anchor="middle" font-size="18" font-weight="bold" fill="#0b141a">✓</text>
+<text x="90" y="401" fill="#f2f3f5">No break in end-to-end encryption found</text>
+</g>
+</svg>

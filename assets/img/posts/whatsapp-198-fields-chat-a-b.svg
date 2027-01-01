@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-label="Chat A and Chat B both have 12 messages received and 5 sent, but Chat B also shows 3 profile views, 2 View Once opens, 2 expired unread, and a contact added mid-chat">
+<rect width="760" height="460" fill="#101216"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f5">Same message count, different story</text>
+<text x="36" y="84" font-family="sans-serif" font-size="18" fill="#a7adb8">Symbolic Software test chats, fictional inputs</text>
+<text x="430" y="126" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#a7adb8">Chat A</text>
+<text x="620" y="126" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#25d366">Chat B</text>
+<g font-family="sans-serif" font-size="18" fill="#c9ced8">
+<text x="36" y="168">Messages received</text>
+<text x="36" y="212">Messages sent</text>
+<text x="36" y="256">Profile views</text>
+<text x="36" y="300">View Once opens</text>
+<text x="36" y="344">Expired unread</text>
+<text x="36" y="388">Added to contacts</text>
+</g>
+<g font-family="sans-serif" font-size="20" font-weight="bold" fill="#f2f3f5" text-anchor="middle">
+<text x="430" y="168">12</text><text x="620" y="168">12</text>
+<text x="430" y="212">5</text><text x="620" y="212">5</text>
+<text x="430" y="256">0</text><text x="620" y="256">3</text>
+<text x="430" y="300">0</text><text x="620" y="300">2</text>
+<text x="430" y="344">0</text><text x="620" y="344">2</text>
+<text x="430" y="388">no</text><text x="620" y="388">yes</text>
+</g>
+<line x1="36" y1="140" x2="724" y2="140" stroke="#3a3f4a" stroke-width="2"/>
+<line x1="36" y1="406" x2="724" y2="406" stroke="#3a3f4a" stroke-width="2"/>
+<text x="36" y="440" font-family="sans-serif" font-size="17" fill="#a7adb8">No message text needed to tell these two apart.</text>
+</svg>

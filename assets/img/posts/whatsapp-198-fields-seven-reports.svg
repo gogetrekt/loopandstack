@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-label="Seven WhatsApp reports can share one monthly chat ID: chat activity, calls, notifications, blocks and reports, Meta AI, business chats, and safety warnings">
+<rect width="760" height="470" fill="#101216"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f5">Seven reports, one monthly chat ID</text>
+<text x="36" y="84" font-family="sans-serif" font-size="18" fill="#a7adb8">A shared ID is what lets separate logs be matched</text>
+<rect x="255" y="112" width="250" height="62" rx="31" fill="#005c4b"/>
+<text x="380" y="150" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff">monthly thread_id</text>
+<g stroke="#3a3f4a" stroke-width="2">
+<line x1="380" y1="174" x2="130" y2="216"/><line x1="380" y1="174" x2="380" y2="216"/><line x1="380" y1="174" x2="630" y2="216"/>
+<line x1="380" y1="174" x2="130" y2="316"/><line x1="380" y1="174" x2="380" y2="316"/><line x1="380" y1="174" x2="630" y2="316"/>
+<line x1="380" y1="174" x2="380" y2="400"/>
+</g>
+<g font-family="sans-serif" font-size="18" fill="#f2f3f5" text-anchor="middle">
+<rect x="30" y="216" width="200" height="54" rx="12" fill="#1b1f27"/><text x="130" y="250">Chat activity</text>
+<rect x="280" y="216" width="200" height="54" rx="12" fill="#1b1f27"/><text x="380" y="250">Calls</text>
+<rect x="530" y="216" width="200" height="54" rx="12" fill="#1b1f27"/><text x="630" y="250">Notifications</text>
+<rect x="30" y="316" width="200" height="54" rx="12" fill="#1b1f27"/><text x="130" y="350">Blocks, reports</text>
+<rect x="280" y="316" width="200" height="54" rx="12" fill="#1b1f27"/><text x="380" y="350">Meta AI</text>
+<rect x="530" y="316" width="200" height="54" rx="12" fill="#1b1f27"/><text x="630" y="350">Business chats</text>
+<rect x="280" y="400" width="200" height="54" rx="12" fill="#1b1f27"/><text x="380" y="434">Safety warnings</text>
+</g>
+</svg>
