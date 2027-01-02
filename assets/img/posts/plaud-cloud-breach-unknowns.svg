@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="What Plaud has not said">
+<rect width="760" height="360" fill="#f7f5f0"/>
+<text x="36" y="48" font-size="26" font-weight="bold" fill="#1a1d21">What Plaud has not said</text>
+<text x="36" y="80" font-size="18" fill="#444b54">As of its December 31 notice and January 1 reporting</text>
+<circle cx="52" cy="112" r="9" fill="#b91c1c"/><text x="78" y="118" font-size="20" font-weight="bold" fill="#1a1d21">How many customers</text><text x="78" y="148" font-size="18" fill="#444b54">A subset of workspaces. No number, out of 3M+ users</text><circle cx="52" cy="190" r="9" fill="#c2410c"/><text x="78" y="196" font-size="20" font-weight="bold" fill="#1a1d21">How the intruder got in</text><text x="78" y="226" font-size="18" fill="#444b54">No entry point, no dwell time before Dec 15</text><circle cx="52" cy="268" r="9" fill="#6d28d9"/><text x="78" y="274" font-size="20" font-weight="bold" fill="#1a1d21">Whether files were copied</text><text x="78" y="304" font-size="18" fill="#444b54">Accessed is confirmed. Misuse: no evidence so far</text>
+</svg>
