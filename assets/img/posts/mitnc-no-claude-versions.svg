@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-label="MITNC 1.0 versus 1.1: 1.0 names Anthropic with no way back, 1.1 excludes labs by conduct and restores rights after 30 days of verified change, with no registry">
+<rect width="760" height="470" fill="#101216"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f5">1.0 names a company. 1.1 names a behavior</text>
+<rect x="36" y="80" width="332" height="300" rx="12" fill="#1b1e24" stroke="#3a3f4a" stroke-width="2"/>
+<text x="60" y="122" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8b93e">MITNC-1.0 · No Claude</text>
+<text x="60" y="162" font-family="sans-serif" font-size="18" fill="#e6e9f0">Excludes Anthropic</text>
+<text x="60" y="190" font-family="sans-serif" font-size="18" fill="#e6e9f0">by name, plus affiliates</text>
+<text x="60" y="218" font-family="sans-serif" font-size="18" fill="#e6e9f0">and its crawlers.</text>
+<text x="60" y="262" font-family="sans-serif" font-size="18" fill="#a7adb8">No cure clause.</text>
+<text x="60" y="290" font-family="sans-serif" font-size="18" fill="#a7adb8">No way back in.</text>
+<text x="60" y="334" font-family="sans-serif" font-size="18" fill="#a7adb8">Text now frozen.</text>
+<rect x="392" y="80" width="332" height="300" rx="12" fill="#1b1e24" stroke="#3a3f4a" stroke-width="2"/>
+<text x="416" y="122" font-family="sans-serif" font-size="20" font-weight="bold" fill="#7aa2f7">MITNC-1.1 · No Capture</text>
+<text x="416" y="162" font-family="sans-serif" font-size="18" fill="#e6e9f0">Excludes any lab that</text>
+<text x="416" y="190" font-family="sans-serif" font-size="18" fill="#e6e9f0">trains on public work,</text>
+<text x="416" y="218" font-family="sans-serif" font-size="18" fill="#e6e9f0">then locks research.</text>
+<text x="416" y="262" font-family="sans-serif" font-size="18" fill="#a7adb8">Rights return after 30</text>
+<text x="416" y="290" font-family="sans-serif" font-size="18" fill="#a7adb8">days of verified change.</text>
+<text x="416" y="334" font-family="sans-serif" font-size="18" fill="#a7adb8">No registry decides.</text>
+<text x="36" y="430" font-family="sans-serif" font-size="18" fill="#a7adb8">Both are source-available, not OSI open source.</text>
+</svg>

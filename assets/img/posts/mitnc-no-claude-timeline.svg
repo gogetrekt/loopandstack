@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" role="img" aria-label="Timeline: December 18 Anthropic blocks pretraining research, December 19 MITNC 1.0, December 24 MITNC 1.1, December 31 tracker counts 18,875 repositories">
+<rect width="760" height="430" fill="#101216"/>
+<text x="36" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f5">Thirteen days from block to boycott</text>
+<text x="36" y="84" font-family="sans-serif" font-size="18" fill="#a7adb8">December 2026. Repository count is MITNC-1.0 only.</text>
+<line x1="70" y1="130" x2="70" y2="380" stroke="#3a3f4a" stroke-width="3"/>
+<circle cx="70" cy="140" r="10" fill="#7aa2f7"/>
+<text x="100" y="138" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f2f3f5">Dec 18</text>
+<text x="100" y="164" font-family="sans-serif" font-size="18" fill="#c9ced8">Anthropic: next Opus blocks pretraining research</text>
+<circle cx="70" cy="205" r="10" fill="#e8b93e"/>
+<text x="100" y="203" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f2f3f5">Dec 19</text>
+<text x="100" y="229" font-family="sans-serif" font-size="18" fill="#c9ced8">The Shop publishes MIT + NO CLAUDE (1.0)</text>
+<circle cx="70" cy="270" r="10" fill="#e8b93e"/>
+<text x="100" y="268" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f2f3f5">Dec 24</text>
+<text x="100" y="294" font-family="sans-serif" font-size="18" fill="#c9ced8">MIT + No Capture (1.1) drops the company name</text>
+<circle cx="70" cy="345" r="10" fill="#3fb968"/>
+<text x="100" y="343" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f2f3f5">Dec 31</text>
+<text x="100" y="369" font-family="sans-serif" font-size="18" fill="#c9ced8">Tracker verifies 18,875 public repos on 1.0</text>
+</svg>
