@@ -48,7 +48,7 @@ Think about what lives in that archive for the people who use these things serio
 
 And half the people exposed never chose Plaud at all. Everyone else in the room, everyone on the other end of the call, is in those files too. They get no email from no-reply@plaud.ai. They may not even know a recorder was running.
 
-![Plaud web and app showing a synced meeting summary](/assets/img/posts/plaud-cloud-breach-app.svg)
+![Plaud web and app showing a synced meeting summary](/assets/img/posts/plaud-cloud-breach-app-v2.svg)
 *The product is the archive: recordings sync to Plaud's cloud, where they become transcripts and summaries. (Image: Plaud)*
 
 None of this should have been a surprise to Plaud, to its credit. The company advertises the full compliance shelf: AES-256 encryption at rest, TLS 1.2 or higher in transit, SOC 2 Type II, ISO 27001 and 27701. It also says it does not train AI models on customer data by default, which the notice repeats.
